@@ -183,6 +183,7 @@ sinosft/
 ├── docs/
 │   ├── SINOSFT_公开版白皮书.md      ← 公开版白皮书 · 宏观工程逻辑与哲学理念
 │   ├── SINOSFT_公开版白皮书.html    ← 深蓝画卷 · 动图宣传页
+│   ├── SINOSFT_公开版白皮书.pdf     ← 公开版白皮书 · 印刷本
 │   ├── SINOSFT_公开版白皮书摘要.md  ← 宏观摘要 · 一页读懂
 │   ├── manifesto.html               ← 《海洋文明工程宣言》深蓝画卷版
 │   └── rules/                       ← A/B/C 三系统规则三件
