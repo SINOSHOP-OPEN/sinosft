@@ -117,6 +117,20 @@ SinoSFT 探索第三条路 —— **悬浮**。
 如果不能把这条结构的形式化性质写成可被机器证明的命题，
 那么它就只是一张漂亮的示意图。因此我们以数学为宪法，以代码为城墙。
 
+### 概念速览 · 技术持续进化中
+
+> 2026-11 新增：**SINOSFT 悬浮隧道概念剖面**与**公开版白皮书摘要**。
+> 评委与同行可从这两份材料快速把握本项目的宏观工程逻辑；
+> 全部精确尺寸、构造细节与编码体系细节不在公开范围（详见摘要「边界声明」）。
+
+| 材料 | 入口 |
+|:--|:--|
+| 概念剖面（零参数示意） | [`figures/fig01_cross_section_concept.png`](figures/fig01_cross_section_concept.png) |
+| 公开版白皮书摘要（宏观介绍） | [`docs/SINOSFT_公开版白皮书摘要.md`](docs/SINOSFT_公开版白皮书摘要.md) |
+| 公开版白皮书（深蓝画卷 / 文本） | [`docs/`](docs/) |
+
+![SINOSFT 概念剖面](figures/fig01_cross_section_concept.png)
+
 ### 技术栈
 
 `Z3 SMT` `Lean 4` `Python` `Monte Carlo` `FFT` `Tube-MPC` `JONSWAP` `SFT`
@@ -160,7 +174,11 @@ sinosft/
 ├── CONTRIBUTING.md      ← 参与方式 · Issue 提交规则与许可
 ├── docs/
 │   ├── SINOSFT_公开版白皮书.md      ← 公开版白皮书 · 宏观工程逻辑与哲学理念
-│   └── SINOSFT_公开版白皮书.html    ← 深蓝画卷 · 动图宣传页
+│   ├── SINOSFT_公开版白皮书.html    ← 深蓝画卷 · 动图宣传页
+│   ├── SINOSFT_公开版白皮书摘要.md  ← 宏观摘要 · 一页读懂
+│   └── rules/                       ← A/B/C 三系统规则三件
+├── figures/
+│   └── fig01_cross_section_concept.png ← 概念剖面 · 零参数示意
 ├── LICENSE
 ├── README.md            ← 本文件
 ```
