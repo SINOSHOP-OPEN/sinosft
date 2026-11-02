@@ -160,6 +160,9 @@ SinoSFT 探索第三条路 —— **悬浮**。
 ```
 sinosft/
 ├── CONTRIBUTING.md      ← 参与方式 · 数字存证与共建共享
+├── docs/
+│   ├── SINOSFT_公开版白皮书.md      ← 公开版白皮书 · 宏观工程逻辑与哲学理念
+│   └── SINOSFT_公开版白皮书.html    ← 深蓝画卷 · 动图宣传页
 ├── LICENSE
 ├── README.md            ← 本文件
 └── README.en.md         ← English version
