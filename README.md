@@ -4,8 +4,6 @@
 <td><b>🌊 SINOSHOP 星系</b></td>
 <td><a href="https://gitee.com/sinoshop/sinoshop-hub">星系导航</a></td>
 <td><a href="https://sinoshop-open.github.io/webpage/">官网</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/docs/evidence/index.html">验证证据</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/docs/datasets/index.html">数据集总览</a></td>
 <td><a href="https://sinoshop-open.github.io/webpage/whitepaper.html">技术白皮书</a></td>
 </tr>
 </table>
@@ -159,13 +157,12 @@ SinoSFT 探索第三条路 —— **悬浮**。
 
 ```
 sinosft/
-├── CONTRIBUTING.md      ← 参与方式 · 数字存证与共建共享
+├── CONTRIBUTING.md      ← 参与方式 · Issue 提交规则与许可
 ├── docs/
 │   ├── SINOSFT_公开版白皮书.md      ← 公开版白皮书 · 宏观工程逻辑与哲学理念
 │   └── SINOSFT_公开版白皮书.html    ← 深蓝画卷 · 动图宣传页
 ├── LICENSE
 ├── README.md            ← 本文件
-└── README.en.md         ← English version
 ```
 
 数学内核的完整形式化证明代码位于
@@ -191,7 +188,7 @@ sinosft/
 
 - **SINOSHOP** —— 设计与工程团队
 - 开放协作：任何人都可以提交 issue、复现验证、提出改进
-- 贡献即确权 —— 详见 [`CONTRIBUTING.md` 第七章](CONTRIBUTING.md)
+- 参与方式详见 [`CONTRIBUTING.md`](CONTRIBUTING.md)
 
 ---
 
