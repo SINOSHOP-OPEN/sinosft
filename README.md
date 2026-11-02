@@ -18,6 +18,10 @@
 
 > **观天之道，执天之行。以术载道，造福众生。**
 
+**🎬 [🌐 阅读《海洋文明工程宣言》（深蓝画卷版）](./docs/manifesto.html)** ｜ **💻 [⚙️ 查看宏观仿真验证脚本（一键运行）](./verify/verify_sft_public_macro.py)**
+
+> 宣言讲清「为何而建」，脚本判定「是否自洽」——**人能写文案，不能写 PASS。**
+
 **108 秒技术展示片** —— [▶ 在线播放（GitHub Pages · 点开即看 · 无需下载）](https://sinoshop-open.github.io/webpage/#film)
 
 <!-- CREED:START -->
@@ -180,9 +184,12 @@ sinosft/
 │   ├── SINOSFT_公开版白皮书.md      ← 公开版白皮书 · 宏观工程逻辑与哲学理念
 │   ├── SINOSFT_公开版白皮书.html    ← 深蓝画卷 · 动图宣传页
 │   ├── SINOSFT_公开版白皮书摘要.md  ← 宏观摘要 · 一页读懂
+│   ├── manifesto.html               ← 《海洋文明工程宣言》深蓝画卷版
 │   └── rules/                       ← A/B/C 三系统规则三件
 ├── figures/
 │   └── fig01_cross_section_concept.png ← 概念剖面 · 零参数示意
+├── verify/
+│   └── verify_sft_public_macro.py   ← 宏观拓扑自洽验证 · 一键运行
 ├── LICENSE
 ├── README.md            ← 本文件
 ```
