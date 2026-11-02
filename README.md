@@ -18,10 +18,6 @@
 
 > **观天之道，执天之行。以术载道，造福众生。**
 
-**🎬 [🌐 阅读《海洋文明工程宣言》（深蓝画卷版）](./docs/manifesto.html)** ｜ **💻 [⚙️ 查看宏观仿真验证脚本（一键运行）](./verify/verify_sft_public_macro.py)**
-
-> 宣言讲清「为何而建」，脚本判定「是否自洽」——**人能写文案，不能写 PASS。**
-
 **108 秒技术展示片** —— [▶ 在线播放（GitHub Pages · 点开即看 · 无需下载）](https://sinoshop-open.github.io/webpage/#film)
 
 <!-- CREED:START -->
@@ -52,6 +48,20 @@
 *Steadfast Loyalty glowing like the sun and moon; Benevolence nourishing the tide of time.*
 
 <!-- CREED:END -->
+
+<br>
+
+<div align="center">
+
+### 🌊 [阅读《海洋文明工程宣言》（深蓝画卷版）](./docs/manifesto.html)
+
+### ⚙️ [查看并运行宏观仿真验证代码（19/19 PASS）](./verify/verify_sft_public_macro.py)
+
+> 宣言讲清「为何而建」，脚本判定「是否自洽」——**人能写文案，不能写 PASS。**
+
+</div>
+
+<br>
 
 **创新定位 · INNOVATION**　**第三条路 · 悬浮** Flotation　·　**门槛在数学** Proof-first　·　**公理可证** Axioms proved　·　**一条能源链** One chain
 
