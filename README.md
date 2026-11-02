@@ -53,7 +53,7 @@
 
 <div align="center">
 
-### 🌊 [阅读《海洋文明工程宣言》（深蓝画卷版）](./docs/manifesto.html)
+### 🌊 [阅读《海洋文明工程宣言》（深蓝画卷版 · 公网舞台）](https://sinoshop-open.github.io/webpage/docs/manifesto.html)
 
 ### ⚙️ [查看并运行宏观仿真验证代码（19/19 PASS）](./verify/verify_sft_public_macro.py)
 
