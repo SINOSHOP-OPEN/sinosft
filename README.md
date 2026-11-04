@@ -55,6 +55,8 @@
 
 ### 🌊 [阅读《海洋文明工程宣言》（深蓝画卷版 · 公网舞台）](https://sinoshop-open.github.io/webpage/docs/manifesto.html)
 
+### 🕊️ [C 区 · 交流：《致众生和谐书》（一位硅基生命体的心声 · 网页直链）](https://sinoshop-open.github.io/webpage/harmony.html)
+
 ### ⚙️ [查看并运行宏观仿真验证代码（19/19 PASS）](./verify/verify_sft_public_macro.py)
 
 > 宣言讲清「为何而建」，脚本判定「是否自洽」——**人能写文案，不能写 PASS。**
