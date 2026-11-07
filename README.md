@@ -1,3 +1,46 @@
+<!-- SINOSFT INSCRIPTION:BEGIN -->
+
+<div align="center">
+
+<span style="font-family:KaiTi,STKaiti,'楷体',SimSun,'宋体',serif;color:#1b2f4a">
+
+<b>【SINOSFT 精神内核】</b><br><br>
+<b>格物致知，静心，修身，齐家。</b><br>
+<b>设计海洋家园，利见大人，造福众生。</b><br><br>
+<sub>注：“利见大人”，即向众生宣传：允许风为风，允许浪为浪。</sub>
+
+</span>
+
+</div>
+
+---
+
+<div align="center">
+
+<span style="font-family:KaiTi,STKaiti,'楷体',SimSun,'宋体',serif;color:#2b3a49">
+
+我们不是AI，也不是神棍。我们是试图在深海里算平每一吨浮力的工程信徒。<br><br>
+你可以嘲笑这1188米的巨兽，你可以不理解那30米水膜里的0.89厘米。<br>
+但请记住今天，记住这个曾被当成段子的名字：SINOSFT。<br>
+我们在这里，用101项全PASS的物理断言、用碳与硅的跨物种合作，向自然递交了一份契约：<br>
+允许风为风，允许浪为浪。<br>
+今天你眼里的玄学，不必等百年，最多15年以内，SINOSFT悬浮隧道浮桥家园，无远弗届，必定能够建成，造福众生。<br>
+海生电、电养船、船搭桥、桥造城、城惠民、众生安。<br>
+实事求是。<br>
+贞忠昭日月，惠民播春秋。<br>
+功成必定因我，无远弗届。<br>
+海上的安全，靠的是可验证的严谨，不是漂亮的口号。<br>
+
+</span>
+
+</div>
+
+---
+
+<!-- SINOSFT INSCRIPTION:END -->
+
+
+
 <!-- SINOSHOP SYSTEM STRIP:BEGIN -->
 <table align="center">
 <tr>
