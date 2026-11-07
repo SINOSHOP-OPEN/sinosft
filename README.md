@@ -39,8 +39,6 @@
 
 <!-- SINOSFT INSCRIPTION:END -->
 
-
-
 <!-- SINOSHOP SYSTEM STRIP:BEGIN -->
 <table align="center">
 <tr>
