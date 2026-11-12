@@ -16,11 +16,26 @@
 
 > **Seek truth from facts — with it, every barrier yields and every undertaking prevails.**
 
-[![Assertions](https://img.shields.io/badge/physical_assertions-512_REPRODUCIBLE_·_15_SCRIPTS_·_EXIT%3D0-1b2f4a?style=flat-square)](https://gitee.com/sinoshop/SINOSFT/tree/master/verify)
+[![Assertions](https://img.shields.io/badge/assertion_package-512_·_ONE--CLICK_·_EXIT%3D0-1b2f4a?style=flat-square)](https://gitee.com/sinoshop/SINOSFT/tree/master/verify)
 [![Data IP](https://img.shields.io/badge/national_data_IP-17_filed_·_1_in_publicity-8a6d3b?style=flat-square)](https://sinoshop-open.github.io/webpage/docs/datasets/index.html)
 [![Span](https://img.shields.io/badge/floating_base-1%2C188_m-2ea88c?style=flat-square)](https://gitee.com/sinoshop/SINOSFT)
 [![License](https://img.shields.io/badge/License-Apache--2.0-2ea88c?style=flat-square)](LICENSE)
 
+<!-- SINOSFT COUNT NOTE:BEGIN -->
+
+## Assertion count and version note
+
+**Authoritative wording (Chinese, verbatim): 512 项物理断言验证包（一键复现，EXIT=0）** — English rendering: *512-assertion physical verification package (one-click reproducible, EXIT=0)*. The count is determined by the actual scripts in `physics-assertions-512/`.
+
+| Figure | Status | Note |
+|:--|:--|:--|
+| **512** | Current authoritative count for this package | Uniform wording: 512 项物理断言验证包（一键复现，EXIT=0）; 15 `public_verify_*.py` scripts plus `run_all.py`; each exits 0 |
+| 247 | Earlier display figure for this repository, retired | Superseded by 512 |
+| 361 | **Separate, parallel subsystem; not a historical release of this package** | Belongs to the SinoPORT floating-port digital-twin line (`sinoshop/SinoPORT`, `sinoshop/Sinoport-public`); not merged into the 512 count |
+
+> The 361 figure is not an intermediate step between 247 and 512. The same wording is used in the README and in external material; no absolute claims are made. Display pages and the repository description are aligned separately.
+
+<!-- SINOSFT COUNT NOTE:END -->
 ## Key Entries
 
 | Document | Link |
