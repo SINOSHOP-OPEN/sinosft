@@ -19,7 +19,7 @@
 
 | 文档 | 入口 |
 |:--|:--|
-| 《SINOSFT 技术白皮书》公开版 V22.0-s | [文本](SINOSFT_公开版白皮书.md) ｜ [深蓝画卷](SINOSFT_公开版白皮书.html) ｜ [印刷本](SINOSFT_公开版白皮书.pdf) ｜ [一页摘要](SINOSFT_公开版白皮书摘要.md) |
+| 《SINOSFT 技术白皮书》公开版 V22.0-s | [文本](SINOSFT_公开版白皮书.md) ｜ [深蓝画卷](https://sinoshop-open.github.io/webpage/sinosft-whitepaper.html) ｜ [印刷本](SINOSFT_公开版白皮书.pdf) ｜ [一页摘要](SINOSFT_公开版白皮书摘要.md) |
 | 技术开源合作站（面向工程师） | [sinosft-opensource.html](sinosft-opensource.html) |
 | A/B/C 三系统规则（机制层公开） | [rules/](rules/) |
 | 宏观自洽验证脚本 | [verify/verify_sft_public_macro.py](../verify/verify_sft_public_macro.py) |
