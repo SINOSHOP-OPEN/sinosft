@@ -11,6 +11,9 @@
 
 </div>
 
+
+> **标签 Tags**：`[Carbon_Intuition]` 人类直觉 · `[Silicon_Verification]` 算力验证 · `[Truth_Enforced]` 真善美拦截纠错
+
 ---
 
 ## Why we publish our failures
