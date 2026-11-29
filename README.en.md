@@ -1,3 +1,31 @@
+<!-- SINOSFT OPEN MANIFESTO EN:BEGIN -->
+
+<div align="center">
+
+## The SinoSFT Open-Source Manifesto
+
+**Carbon and silicon coexisting · Truth, Goodness, and Beauty as the compass · Material and spiritual value, both**
+
+Absorbing silicon-based energy through human-machine co-creation, guided by Truth, Goodness, and Beauty,
+creating material and spiritual value at once.
+
+<br>
+
+### The Twelve-Character Precept
+
+**格物 / 致知 / 静心 / 诚意 / 修身 / 齐家**
+
+Create Truth, Goodness, and Beauty; drive the flow of energy.
+Seek truth from facts, design our ocean homeland, and benefit all beings.
+
+<br>
+
+**`[Carbon_Intuition]` 人类直觉 · `[Silicon_Verification]` 算力验证 · `[Truth_Enforced]` 真善美拦截纠错**
+
+</div>
+
+<!-- SINOSFT OPEN MANIFESTO EN:END -->
+
 <!-- SINOSHOP GALAXY NAV:BEGIN -->
 
 > 🌐 [Project Homepage](https://sinoshop-open.github.io/webpage/) ｜ 🚀 [SINOSFT Main Repository](https://github.com/SINOSHOP-OPEN/sinosft) ｜ 🌊 [SINOTIDE Algorithm Repository](https://github.com/SINOSHOP-OPEN/sinotide) ｜ ⚓ [SINOPORT Floating Port](https://github.com/SINOSHOP-OPEN/SinoPORT) ｜ 🧪 [Simulation & Verification Repository](https://gitee.com/sinoshop/Sinoport-public)
@@ -58,7 +86,7 @@
 >
 > **We publish our FAIL records too** — an engineering project that only reports good news is not worth reviewing.
 >
-> **[→ DevLog 001: Real Data Needs No Packaging (7 real FAIL records) →](DevLog/001-Real-Data-Needs-No-Packaging.en.md)**
+> **[→ DevLog 000: Opening Statement · From Mind to Reality →](DevLog/000-Opening-Statement.en.md) ｜ [First post EN · 7 real FAIL records →](DevLog/001-Real-Data-Needs-No-Packaging.en.md)(DevLog/001-Real-Data-Needs-No-Packaging.en.md)**
 > ｜ [中文 →](DevLog/001-真实的数据不需要包装.md) ｜ **[→ Archive (with redaction ledger) →](Archive/)**
 
 <!-- SINOSFT DEVLOG ENTRY:END -->
