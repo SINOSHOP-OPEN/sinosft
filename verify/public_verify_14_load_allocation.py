@@ -84,7 +84,7 @@ def assertions(results):
         "载荷扫描 %d 档全部可由载荷组合 + 连续微调覆盖（覆盖率 100%%）"
         % results["load_steps"])
     chk(results["max_shortfall"] <= FINE_TOL,
-        "最大缺口 ≤ 连续微调分辨率（组合调度无死区）")
+        "最大缺口 ≤ 连续微调分辨率（组合调度连续无空档）")
     chk(results["no_overshoot"],
         "任一载荷档释放权重均不超过目标载荷（不过冲）")
     chk(results["sum_weights"] == 1.0,
