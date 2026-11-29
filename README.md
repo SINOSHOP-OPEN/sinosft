@@ -4,6 +4,8 @@
 
 <!-- SINOSHOP GALAXY NAV:END -->
 
+> 📢 [SINOSHOP 开源共创宣传页](https://sinoshop-ocean-homeland.app.workbuddy.host/?sharecode=EZGT4RHULR) ｜ [English](https://sinoshop-ocean-homeland.app.workbuddy.host/en/?sharecode=EZGT4RHULR) —— 看得见的规格全部公开，看不见的组合共同验证。
+
 <!-- SINOSHOP LANG SWITCH:BEGIN -->
 
 > 🌏 **Language** ｜ 简体中文 ｜ [English Version →](./README.en.md)
@@ -57,12 +59,12 @@ Investigate things, extend knowledge, calm the mind, be sincere, cultivate onese
 
 <div align="center">
 
-[![物理断言](https://img.shields.io/badge/物理断言验证包-512_项_·_一键复现_·_EXIT%3D0-1b2f4a?style=flat-square)](https://gitee.com/sinoshop/SINOSFT/tree/master/verify)
+[![物理断言](https://img.shields.io/badge/物理断言验证包-512_项_·_一键复现_·_EXIT%3D0-1b2f4a?style=flat-square)](https://github.com/SINOSHOP-OPEN/sinosft/tree/main/verify)
 [![数据知识产权](https://img.shields.io/badge/数据知识产权-已发证_1_项_·_平台在册_19_条-8a6d3b?style=flat-square)](https://sinoshop-open.github.io/webpage/docs/datasets/index.html)
 [![登记证书](https://img.shields.io/badge/数据知识产权已登记-SZ2026110011630.1-1b2f4a?style=flat-square&logo=readme&logoColor=white)](assets/Data_IP_Certificate_SZ2026110011630.1.pdf)
-[![跨海悬浮底座](https://img.shields.io/badge/跨海悬浮交通底座-1%2C188_m-2ea88c?style=flat-square)](https://gitee.com/sinoshop/SINOSFT/blob/master/figures/fig01_cross_section_concept.png)
+[![跨海悬浮底座](https://img.shields.io/badge/跨海悬浮交通底座-1%2C188_m-2ea88c?style=flat-square)](https://github.com/SINOSHOP-OPEN/sinosft/blob/main/figures/fig01_cross_section_concept.png)
 [![License](https://img.shields.io/badge/License-Apache--2.0-2ea88c?style=flat-square)](LICENSE)
-[![数学内核](https://img.shields.io/badge/数学内核-Lean_4_+_Z3_SMT-1b2f4a?style=flat-square)](https://gitee.com/sinoshop/SINOSFT)
+[![数学内核](https://img.shields.io/badge/数学内核-Lean_4_+_Z3_SMT-1b2f4a?style=flat-square)](https://github.com/SINOSHOP-OPEN/sinosft)
 
 </div>
 
@@ -89,6 +91,47 @@ Investigate things, extend knowledge, calm the mind, be sincere, cultivate onese
 </div>
 
 <!-- SINOSFT TGB ENTRY:END -->
+
+<!-- SINOSFT COUNT NOTE:BEGIN -->
+
+## 计数口径与版本说明
+
+**权威表述：512 项物理断言验证包（一键复现，EXIT=0）**。计数以仓库内 `verify/` 目录的 15 支 `public_verify_*.py` 与 `run_all.py` 实际运行为准，一键复跑即可独立复核。
+
+| 数字 | 性质 | 说明 |
+|:--|:--|:--|
+| **512 项** | 本包现行权威计数 | 统一表述为「512 项物理断言验证包（一键复现，EXIT=0）」；`verify/` 内 15 支 `public_verify_*.py` 与 `run_all.py`，逐支 `exit=0` |
+| 247 项 | 本仓早期展示口径，已废止 | 曾用于早期展示与仓库简介，现统一以 512 项为准 |
+| 361 项 | 并列独立子系统，**非本包历史版本** | 属 SINOSHOP 生态内 `sinoshop/SinoPORT` 与 `sinoshop/Sinoport-public`（SinoPORT 悬浮港数字孪生体系，15 条验证主线 · 19 份核验结果）；与本包分属不同体系，不合并计数 |
+
+> 关于版本演进：早期展示曾使用 247 项，本包现行权威计数为 512 项；361 项属并列的 SinoPORT 独立子系统，不是本包的中间版本，因此三者不构成一条递进的版本链。对外与仓内统一采用「512 项物理断言验证包（一键复现，EXIT=0）」，不作绝对化宣称。展示页与仓库简介的同步状态，以平台当前显示为准。
+
+<!-- SINOSFT COUNT NOTE:END -->
+
+---
+
+
+<!-- SINOSFT DEVLOG ENTRY:BEGIN -->
+
+<div align="center">
+
+<table align="center" width="94%" cellspacing="0" cellpadding="18" style="border:2px solid #8a6d3b;border-radius:4px;background:linear-gradient(180deg,#fdfaf4 0%,#f4ece0 100%)">
+<tr><td align="center">
+
+### 📓 DevLog · 开发日志　＆　📦 Archive · 历史版本档案馆
+
+<b>我们把 FAIL 也发出来</b> —— 因为一个只报喜的工程，不值得被复核。
+
+**[→ DevLog 首篇：真实的数据，不需要包装（含 7 条真实 FAIL 记录）→](DevLog/001-真实的数据不需要包装.md)**
+**[→ English →](DevLog/001-Real-Data-Needs-No-Packaging.en.md)** ｜ **[→ 历史档案馆（含脱敏台账）→](Archive/)**
+
+<sub>DevLog = the iteration narrative · Archive = the redacted originals, so the narrative can be cross-checked</sub>
+
+</td></tr></table>
+
+</div>
+
+<!-- SINOSFT DEVLOG ENTRY:END -->
 
 ---
 
