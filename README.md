@@ -149,7 +149,7 @@ Investigate things, extend knowledge, calm the mind, be sincere, cultivate onese
 
 <b>我们把 FAIL 也发出来</b> —— 因为一个只报喜的工程，不值得被复核。
 
-**[→ DevLog 000 开篇语 · 从心念到现实 →](DevLog/000-开篇语.md)** ｜ **[→ 第一篇 · 7 条真实 FAIL 记录 →](DevLog/001-真实的数据不需要包装.md)** ｜ **[→ Opening Statement EN →](DevLog/000-Opening-Statement.en.md)** ｜ **[→ First post EN →](DevLog/001-Real-Data-Needs-No-Packaging.en.md)** ｜ **[→ 历史档案馆（含脱敏台账）→](Archive/)**
+**[→ DevLog 首页 · 全部日志 →](https://sinoshop-open.github.io/webpage/devlog/index.html)** ｜ **[→ DevLog 000 开篇语 · 从心念到现实 →](https://sinoshop-open.github.io/webpage/devlog/000-opening-statement.html)** ｜ **[→ 第一篇 · 7 条真实 FAIL 记录 →](https://sinoshop-open.github.io/webpage/devlog/001-real-data-needs-no-packaging.html)** ｜ **[→ Opening Statement EN →](https://sinoshop-open.github.io/webpage/devlog/000-opening-statement.en.html)** ｜ **[→ First post EN →](https://sinoshop-open.github.io/webpage/devlog/001-real-data-needs-no-packaging.en.html)** ｜ **[→ 历史档案馆（含脱敏台账）→](Archive/)**
 
 <sub>DevLog = the iteration narrative · Archive = the redacted originals, so the narrative can be cross-checked</sub>
 
