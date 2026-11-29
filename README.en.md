@@ -17,7 +17,7 @@
 
 **A third path across the deep: flotation — neither buried in the seabed nor exposed at the surface.**
 
-> **Seek truth from facts — with it, every barrier yields and every undertaking prevails.**
+> **Investigate things, extend knowledge, calm the mind, be sincere, cultivate oneself, and harmonize the ecosystem. Create Truth, Goodness, and Beauty; drive the flow of energy. Seek truth from facts, design our ocean homeland, and benefit all beings.**
 
 [![Assertions](https://img.shields.io/badge/assertion_package-512_·_ONE--CLICK_·_EXIT%3D0-1b2f4a?style=flat-square)](https://gitee.com/sinoshop/SINOSFT/tree/master/verify)
 [![Data IP](https://img.shields.io/badge/data_IP-1_certificate_issued_·_19_filings_on_record-8a6d3b?style=flat-square)](https://sinoshop-open.github.io/webpage/docs/datasets/index.html)
@@ -40,6 +40,15 @@
 > The 361 figure is not an intermediate step between 247 and 512. The same wording is used in the README and in external material; no absolute claims are made. Display pages and the repository description are aligned separately.
 
 <!-- SINOSFT COUNT NOTE:END -->
+<!-- SINOSFT TGB ENTRY:BEGIN -->
+
+> ✦ **Truth-Goodness-Beauty Benchmark** ｜ Truth = 512 assertions decided by an actual on-site run · Goodness = dimensionless ecological indicators · Beauty = one single source for image and front page
+> **[→ Enter the Benchmark →](Truth-Goodness-Beauty_Benchmark/)**
+
+<!-- SINOSFT TGB ENTRY:END -->
+
+---
+
 ## Key Entries
 
 | Document | Link |

@@ -4,3 +4,16 @@
 tests/
 test_*.py
 conftest.py
+
+# ── 实跑副产物（尺寸脱敏 · Principle Zero 第 1 道安检）──
+# 验证脚本落盘的 results/summary JSON 含裸尺寸（米/毫米/米²/米³/公斤等），
+# 属 L3 内控口径，绝不入公开仓。公开层只保留脚本、结论级指标与本清单指纹。
+# 复现方式：clone 后运行 physics-assertions-512/run_all.py 现场生成。
+physics-assertions-512/verify_*_results.json
+physics-assertions-512/verify_*_summary.json
+physics-assertions-512/*_results.json
+physics-assertions-512/*_summary.json
+
+# ── Python 运行缓存 ──
+__pycache__/
+*.pyc
