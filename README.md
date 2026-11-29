@@ -22,26 +22,34 @@
 
 <!-- SINOSFT TITLE:END -->
 
-<!-- SINOSFT INSCRIPTION:BEGIN -->
+<!-- SINOSFT CREED FINAL:BEGIN -->
 
 <div align="center">
 
-<span style="font-family:KaiTi,STKaiti,'楷体',SimSun,'宋体',serif;color:#1b2f4a;font-size:110%">
+<table align="center" width="94%" cellspacing="0" cellpadding="22" style="border-top:3px solid #1b2f4a;border-bottom:3px solid #1b2f4a;background:linear-gradient(180deg,#f7f9fb 0%,#eef3f8 100%)">
+<tr><td align="center">
 
-<b>格物致知、静心、修身、齐家。设计海洋家园，利见大人，造福众生。</b>
+<span style="font-family:KaiTi,STKaiti,'楷体',SimSun,'宋体',serif;color:#1b2f4a;font-size:132%;line-height:1.95;letter-spacing:0.14em">
+
+<b>格物、致知、静心、诚意、修身、齐家；</b><br><b>创建真善美意识，推动能量流转。</b><br><b>实事求是，设计海洋家园，造福众生。</b>
+
+</span><br>
+<span style="font-family:Georgia,'Times New Roman',serif;color:#4a5a6a;font-size:96%;line-height:1.85;letter-spacing:0.03em;font-style:italic">
+
+Investigate things, extend knowledge, calm the mind, be sincere, cultivate oneself, and harmonize the ecosystem. Create Truth, Goodness, and Beauty; drive the flow of energy. Seek truth from facts, design our ocean homeland, and benefit all beings.
 
 </span>
 
-</div>
+</td></tr></table>
 
-<!-- SINOSFT INSCRIPTION:END -->
+<!-- SINOSFT CREED FINAL:END -->
 
 <!-- SINOSFT DECLARATION:BEGIN -->
 
 <div align="center">
 
-<b><span style="font-size:118%;color:#1b2f4a">实事求是，可以所向披靡，无往不胜。</span></b><br>
-<sub>Seek truth from facts — with it, every barrier yields and every undertaking prevails.</sub>
+<b><span style="font-size:118%;color:#1b2f4a">实事求是，设计海洋家园，造福众生。</span></b><br>
+<sub>Investigate things, extend knowledge, calm the mind, be sincere, cultivate oneself, and harmonize the ecosystem. Create Truth, Goodness, and Beauty; drive the flow of energy. Seek truth from facts, design our ocean homeland, and benefit all beings.</sub>
 
 </div>
 
@@ -59,6 +67,30 @@
 </div>
 
 <br>
+
+
+<!-- SINOSFT TGB ENTRY:BEGIN -->
+
+<div align="center">
+
+<table align="center" width="94%" cellspacing="0" cellpadding="20" style="border:2px solid #1b2f4a;border-radius:4px;background:linear-gradient(180deg,#f7f9fb 0%,#e9eff5 100%)">
+<tr><td align="center">
+
+### ✦ 真善美开源验证基座 · Truth-Goodness-Beauty Benchmark
+
+<b>真</b> ＝ 512 项物理断言现场实跑判定　｜　<b>善</b> ＝ 无量纲生态结论级指标　｜　<b>美</b> ＝ 1080p 渲染图与首屏同源
+
+<sub>Truth = 512 assertions, decided by an actual on-site run ｜ Goodness = dimensionless ecological indicators ｜ Beauty = one single source for image and front page</sub>
+
+**[→ 进入基座目录 · Enter the Benchmark →](Truth-Goodness-Beauty_Benchmark/)**
+
+</td></tr></table>
+
+</div>
+
+<!-- SINOSFT TGB ENTRY:END -->
+
+---
 
 ### 硬核成果 · Hard Results
 
@@ -106,7 +138,7 @@
 
 </div>
 
-<sub>注：“利见大人”，即向众生宣传：允许风为风，允许浪为浪。</sub>
+<sub><sub>终稿释义：格物、致知、静心、诚意、修身、齐家；创建真善美意识，推动能量流转。实事求是，设计海洋家园，造福众生。</sub></sub>
 
 <!-- SINOSFT MANIFESTO:END -->
 
@@ -129,7 +161,7 @@
 
 在技术圈，我们不缺精妙的算法，也不缺炫酷的模型。但我们深知，在时代的巨浪面前，人心易迷失，技术易无根。
 
-SINOSFT 不仅是一个开源项目，更是一场精神与物理的“双向配平”。我们用 512 项由脚本判定的断言和严谨的受力计算，给悬浮家园焊牢坚实的物理底座；我们用“格物致知、利见大人”的信念，为每一位同行者提供精神的锚点。
+SINOSFT 不仅是一个开源项目，更是一场精神与物理的“双向配平”。我们用 512 项由脚本判定的断言和严谨的受力计算，给悬浮家园焊牢坚实的物理底座；我们用“格物、致知、静心、诚意、修身、齐家”的信念，为每一位同行者提供精神的锚点。
 
 技术，用来在深海里算平每一吨浮力；  
 
