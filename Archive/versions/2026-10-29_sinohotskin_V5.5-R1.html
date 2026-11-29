@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SINOhotSKIN V5.5-R1 · 玄甲 · 海上回收一体化护甲</title>
+    <style>
+        :root {
+            --primary: #1a3a5c;
+            --secondary: #2c5f8a;
+            --accent: #d4a540;
+            --bg: #f7f5f0;
+            --card-bg: #ffffff;
+            --text: #2d2d2d;
+            --border: #e0ddd5;
+            --table-header: #1a3a5c;
+            --table-alt: #f4f2ec;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Georgia", "SimSun", "Noto Serif SC", serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.75;
+            padding: 0;
+            margin: 0;
+        }
+        .toolbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: linear-gradient(135deg, #1a3a5c, #2c5f8a);
+            color: #fff;
+            padding: 16px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .toolbar-title {
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #f0e6c8;
+        }
+        .toolbar-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .btn-download {
+            background: linear-gradient(135deg, #d4a540, #c9952e);
+            color: #1a1a1a;
+            border: none;
+            padding: 12px 28px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 165, 64, 0.4);
+            font-family: "Georgia", "SimSun", serif;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-download:hover {
+            background: linear-gradient(135deg, #e6b850, #d4a540);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(212, 165, 64, 0.6);
+        }
+        .btn-download:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 8px rgba(212, 165, 64, 0.4);
+        }
+        .btn-download svg {
+            width: 22px;
+            height: 22px;
+            fill: #1a1a1a;
+        }
+        .btn-home {
+            background: rgba(255, 255, 255, 0.15);
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            padding: 12px 22px;
+            font-size: 15px;
+            font-weight: 500;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            font-family: "Georgia", "SimSun", serif;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            backdrop-filter: blur(4px);
+        }
+        .btn-home:hover {
+            background: rgba(255, 255, 255, 0.25);
+            border-color: #d4a540;
+        }
+        .btn-home a {
+            color: #fff;
+            text-decoration: none;
+        }
+        .document-wrapper {
+            max-width: 950px;
+            margin: 90px auto 60px auto;
+            padding: 0 20px;
+        }
+        .document {
+            background: var(--card-bg);
+            border-radius: 6px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            padding: 50px 55px;
+            border: 1px solid var(--border);
+        }
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+        .lang-switch a {
+            color: var(--secondary);
+            text-decoration: none;
+            border-bottom: 1px dashed var(--border);
+            padding-bottom: 2px;
+            font-weight: 500;
+        }
+        .lang-switch a:hover {
+            color: var(--accent);
+            border-bottom-color: var(--accent);
+        }
+        h1 {
+            font-size: 26px;
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 6px;
+            letter-spacing: 2px;
+            line-height: 1.4;
+        }
+        .subtitle {
+            text-align: center;
+            font-size: 16px;
+            color: var(--secondary);
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+        .meta-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0 30px 0;
+            font-size: 14px;
+        }
+        .meta-table td {
+            padding: 6px 12px;
+            border: 1px solid var(--border);
+            background: #faf9f5;
+        }
+        .meta-table td:first-child {
+            font-weight: bold;
+            background: #f0ede4;
+            width: 150px;
+            color: var(--primary);
+        }
+        h2 {
+            font-size: 20px;
+            color: var(--primary);
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 8px;
+            margin: 35px 0 18px 0;
+            letter-spacing: 1px;
+        }
+        h3 {
+            font-size: 17px;
+            color: var(--secondary);
+            margin: 25px 0 12px 0;
+            letter-spacing: 0.5px;
+        }
+        p {
+            margin-bottom: 12px;
+            font-size: 15px;
+            text-align: justify;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0 20px 0;
+            font-size: 14px;
+        }
+        table th {
+            background: var(--table-header);
+            color: #fff;
+            padding: 10px 12px;
+            text-align: left;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+        table td {
+            padding: 9px 12px;
+            border: 1px solid var(--border);
+            vertical-align: top;
+        }
+        table tr:nth-child(even) {
+            background: var(--table-alt);
+        }
+        table tr:hover {
+            background: #faf5e8;
+        }
+        ul, ol {
+            margin: 8px 0 15px 25px;
+            font-size: 15px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .callout {
+            background: #f5f1e6;
+            border-left: 5px solid var(--accent);
+            padding: 15px 20px;
+            margin: 20px 0;
+            font-size: 14px;
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+        }
+        .highlight-box {
+            background: #fffef8;
+            border: 1px solid #e8e0cc;
+            border-radius: 6px;
+            padding: 18px 22px;
+            margin: 18px 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+        .footer-sign {
+            text-align: right;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            font-size: 14px;
+            color: #555;
+        }
+        @media (max-width: 768px) {
+            .document { padding: 25px 18px; }
+            .toolbar { padding: 12px 16px; }
+            .toolbar-title { font-size: 14px; }
+            .btn-download { padding: 10px 18px; font-size: 14px; }
+            .btn-home { padding: 10px 16px; font-size: 13px; }
+            h1 { font-size: 20px; }
+            table { font-size: 12px; }
+            table th, table td { padding: 6px 8px; }
+        }
+        @media print {
+            .toolbar { display: none; }
+            .document-wrapper { margin: 0; max-width: 100%; padding: 0; }
+            .document { box-shadow: none; border: none; padding: 20px; }
+            body { background: #fff; }
+            .lang-switch { display: none; }
+        }
+    
+  /* 全站导航条 */
+  .navbar {
+    display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+    padding:12px 16px; margin:0 0 26px;
+    background:#0b2b5c; border-radius:14px;
+  }
+  .navbar a {
+    color:#cfe6fb; text-decoration:none; font-size:.9rem; font-weight:600;
+    padding:5px 14px; border-radius:20px; background:rgba(255,255,255,.10);
+    transition:background .15s;
+  }
+  .navbar a:hover { background:rgba(143,214,255,.28); color:#fff; }
+  .navbar .lang { margin-left:auto; background:#2a7faa; color:#fff; }
+</style>
+</head>
+<body>
+  <div class="navbar">
+    <a href="index.html">🏠 首页 Home</a>
+    <a href="SinoPORT-V6.4.html">🚢 悬浮港 V6.4 编码规范</a>
+    <a href="SinoPORT-V10.5.html">🚦 悬浮港 V10.5 场景集</a>
+    <a href="sinoshop-floating-module.html">🧲 标准浮箱</a>
+    <a href="sinotide-high-tide-power.html">🌊 潮流能</a>
+    <a href="SINOhotSKIN_V5.5-R1.html">🧮 hotSKIN</a>
+    <a href="https://github.com/SINOSHOP-OPEN/SinoPORT" target="_blank">🐛 源码</a>
+    <a class="lang" href="SINOhotSKIN_V5.5-R1-en.html">🌐 English Version</a>
+  </div>
+
+
+    <div class="toolbar">
+        <div class="toolbar-title">📄 SINOhotSKIN V5.5-R1 开源概念版</div>
+        <div class="toolbar-actions">
+            <a href="https://sinoshop-open.github.io/webpage/index.html" class="btn-home" style="color:#fff; text-decoration:none;">🏠 首页</a>
+            <a href="https://sinoshop-open.github.io/webpage/SINOhotSKIN_V5.5-R1-en.html" class="btn-home" style="color:#fff; text-decoration:none;">🌐 English</a>
+            <button class="btn-download" onclick="downloadWord()" title="下载公开版 Word 文档">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zM6 20V4h7v5h5v11H6z"></path>
+                    <path d="M12 15l-4-4h2.5V8h3v3H16l-4 4z"></path>
+                </svg>
+                下载公开版 Word 文档
+            </button>
+        </div>
+    </div>
+
+    <div class="document-wrapper">
+        <div class="document" id="document-content">
+
+            <div class="lang-switch">
+                <a href="https://sinoshop-open.github.io/webpage/SINOhotSKIN_V5.5-R1-en.html">🌐 English</a> &nbsp;|&nbsp;
+                <a href="https://sinoshop-open.github.io/webpage/index.html">🏠 首页</a>
+            </div>
+
+            <h1>SINOhotSKIN V5.5-R1<br>「玄甲·蒸陶·海上回收一体化护甲」<br>技术方案（开源概念版）</h1>
+
+            <p class="subtitle">定军山·蒸陶 · 玄甲 · Marine Recovery Integrated Armor</p>
+
+            <table class="meta-table">
+                <tbody>
+                    <tr><td>版本</td><td>V5.5-R1-open</td></tr>
+                    <tr><td>代号</td><td>定军山·蒸陶 · 玄甲 · Marine Recovery Integrated Armor</td></tr>
+                    <tr><td>编制日期</td><td>2026-08-30</td></tr>
+                    <tr><td>编制单位</td><td>SINOSHOP 工程技术组</td></tr>
+                    <tr><td>文档编号</td><td>SHS-SPEC-026-OPEN</td></tr>
+                    <tr><td>适用对象</td><td>直径9[REDACTED:量级]级星舰规格可复用航天器，面向海上网捕/溅落回收任务</td></tr>
+                    <tr><td>文档性质</td><td>公开概念设计，工程参数以工程文档为准，非制造图纸</td></tr>
+                    <tr><td>修订说明</td><td>在V5.4-R2基础上，结合海上回收优势分析，强化浮力保障、缓冲吸能、密封防腐、打捞接口与快速维护设计。本开源版隐藏具体工艺参数，保留架构思想。</td></tr>
+                </tbody>
+            </table>
+
+            <h2>一、背景与设计目标</h2>
+
+            <h3>1.1 海上回收优势回顾</h3>
+            <p>海上回收相比陆地回收具有<strong>着陆场灵活、安全风险低、基础设施投资小、结构载荷低、任务适应性强</strong>等显著优势，尤其适用于大型可复用航天器和高倾角轨道任务。其核心工程挑战在于：</p>
+            <ul>
+                <li>着网/溅落冲击能量吸收</li>
+                <li>箭体海上漂浮与姿态稳定</li>
+                <li>高盐雾、海水浸泡的长期腐蚀防护</li>
+                <li>回收后快速检测与模块更换</li>
+            </ul>
+            <p>本方案针对上述挑战，构建<strong>「热防护—缓冲—浮力—密封—耐腐蚀」五维一体的外壳护甲系统</strong>。</p>
+
+            <h3>1.2 设计输入（公开摘要）</h3>
+            <table>
+                <tbody>
+                    <tr><th>参数</th><th>值 / 范围</th></tr>
+                    <tr><td>航天器直径</td><td>[REDACTED:尺寸]（量级）</td></tr>
+                    <tr><td>再入质量</td><td>百吨级（例如130 t量级）</td></tr>
+                    <tr><td>回收方式</td><td>海上网捕为主，应急海面溅落为辅</td></tr>
+                    <tr><td>最大着网速度</td><td>垂直 ≤[REDACTED:尺寸]/s（公开范围）</td></tr>
+                    <tr><td>设计海况</td><td>4级海况，生存6级</td></tr>
+                    <tr><td>漂浮时间</td><td>≥72小时</td></tr>
+                    <tr><td>耐盐雾寿命</td><td>≥10年（累计）</td></tr>
+                    <tr><td>重复使用次数</td><td>≥10次（主体结构）</td></tr>
+                </tbody>
+            </table>
+
+            <h3>1.3 设计目标（公开摘要）</h3>
+            <table>
+                <tbody>
+                    <tr><th>指标</th><th>目标值</th></tr>
+                    <tr><td>外壳总重量</td><td>≤[REDACTED:尺寸]（约占再入质量20%）</td></tr>
+                    <tr><td>驻点区耐受热流</td><td>≥2 MW/m²（持续30 s）</td></tr>
+                    <tr><td>着网/溅落峰值加速度</td><td>≤15 g（垂直）</td></tr>
+                    <tr><td>正浮力储备</td><td>≥5% 再入质量</td></tr>
+                    <tr><td>浮力冗余</td><td>任意两个独立浮力腔破损仍正浮</td></tr>
+                    <tr><td>海水浸泡密封性</td><td>关键设备舱48 h无渗漏</td></tr>
+                    <tr><td>单块面板更换时间</td><td>≤30 min（海上）</td></tr>
+                    <tr><td>底部包底模块更换时间</td><td>≤2 h（海上）</td></tr>
+                </tbody>
+            </table>
+
+            <h2>二、总体架构与层序设计</h2>
+
+            <h3>2.1 外壳层序（迎风面全层序，概念示意）</h3>
+            <p>自外向内，各层厚度按热流与力学需求分区优化，不公开具体数值：</p>
+            <table>
+                <tbody>
+                    <tr><th>层号</th><th>名称</th><th>材料/结构（通用描述）</th><th>厚度（量级）</th><th>功能</th></tr>
+                    <tr><td>①</td><td>外隔热/耐蚀层</td><td>氧化铝基泡沫陶瓷，表面榫卯，底面捆带凹槽</td><td>约8–[REDACTED:尺寸]（按区域）</td><td>再入热防护、抗热震、耐海水</td></tr>
+                    <tr><td>—</td><td>固定捆带</td><td>氧化铝基陶瓷纤维带，位于底面凹槽</td><td>宽约10 mm</td><td>机械固定，受热&lt;800°C</td></tr>
+                    <tr><td>②</td><td>外承力面板</td><td>玄武岩纤维增强陶瓷基复合材料</td><td>约4 mm</td><td>支撑陶瓷层</td></tr>
+                    <tr><td>③</td><td>蜂窝橡胶泡沫缓冲层</td><td>闭孔蜂窝橡胶（梯度厚度）</td><td>约10–[REDACTED:尺寸]</td><td>冲击吸能、浮力、密封</td></tr>
+                    <tr><td>④</td><td>中层蜂窝骨架</td><td>玄武岩/竹纤维混杂复合材料蜂窝</td><td>约3–[REDACTED:尺寸]</td><td>结构连接、浮力腔分隔</td></tr>
+                    <tr><td>⑤</td><td>第一蒸汽腔（外水仓）</td><td>玄武岩纤维编织袋+蒸馏水</td><td>约2 mm腔隙</td><td>蒸发冷却、热沉</td></tr>
+                    <tr><td>⑥</td><td>第二蒸汽腔（内水仓）</td><td>玄武岩纤维编织袋+蒸馏水</td><td>约2 mm腔隙</td><td>二次热沉</td></tr>
+                    <tr><td>⑦</td><td>内层结构面板</td><td>氧化铝陶瓷/碳纤维混杂</td><td>约2 mm</td><td>密封、内压承载</td></tr>
+                    <tr><td>⑧</td><td>内隔热层</td><td>竹纤维/再生塑料复合气凝胶</td><td>约2–[REDACTED:尺寸]</td><td>残余热隔离</td></tr>
+                    <tr><td>⑨</td><td>适配层</td><td>碳纤维/玄武岩纤维混杂薄层</td><td>约1–[REDACTED:尺寸]</td><td>载荷过渡、锚固界面</td></tr>
+                    <tr><td>⑩</td><td>主承力结构</td><td>箭体原有不锈钢壳体（继承）</td><td>约4 mm（原有）</td><td>轴压/弯曲主承载</td></tr>
+                </tbody>
+            </table>
+
+            <div class="callout">背风面采用简化配置：玄武岩纤维编织布外层（含耐高温涂层）+ 蜂窝橡胶泡沫 + 闭孔泡沫浮力块 + 硅橡胶密封层，无陶瓷和水仓，具体厚度按需调整。</div>
+
+            <h3>2.2 浮力与密封一体化设计（概念）</h3>
+            <p><strong>浮力储备来源：</strong></p>
+            <ul>
+                <li>中空桁架密封腔体</li>
+                <li>蜂窝橡胶泡沫闭孔结构</li>
+                <li>背风面附加闭孔泡沫浮力块</li>
+                <li>底部包底模块内嵌浮力气囊（可选）</li>
+            </ul>
+            <p>经初步估算，外壳自身浮力约20吨量级，不足以保证百吨级箭体漂浮，因此<strong>必须附加充气式浮力系统</strong>。</p>
+
+            <div class="highlight-box">
+                <p><strong>附加浮力系统（概念描述）：</strong></p>
+                <ul>
+                    <li>在箭体外部设置<strong>可充气式浮力气囊</strong>，收纳于外壳夹层内，触水后自动充气或遥控充气。</li>
+                    <li>气囊总容积≥[REDACTED:尺寸]（按再入质量比例确定），使总浮力大于箭体重力，确保漂浮。</li>
+                    <li>气囊沿箭体周向均布多个独立气囊，单个破损不影响整体。</li>
+                    <li>气囊材料为多层复合织物（芳纶/玄武岩纤维增强聚氨酯），耐海水、耐紫外线、可重复使用。</li>
+                </ul>
+            </div>
+
+            <p><strong>密封设计：</strong></p>
+            <ul>
+                <li>外壳所有接缝采用<strong>高温密封胶+硅橡胶</strong>双重密封。</li>
+                <li>内部关键设备舱独立密封，防护等级IP68。</li>
+                <li>箭体不锈钢壳体本身为焊接密封结构，提供基本水密性。</li>
+                <li>捆带凹槽、锚固点等开孔处用柔性密封胶填堵。</li>
+            </ul>
+
+            <h2>三、海上回收专项设计</h2>
+
+            <h3>3.1 冲击缓冲系统</h3>
+            <p><strong>网捕回收模式：</strong></p>
+            <ul>
+                <li>回收网采用高强度合成纤维编织，网面预张力可调，最大挠度≥[REDACTED:尺寸]。</li>
+                <li>箭体接触网面时，蜂窝橡胶缓冲层首先变形吸能，随后网面下凹延长减速行程。</li>
+                <li>峰值加速度通过组合缓冲控制在远低于15 g的安全范围（约2–3 g量级）。</li>
+            </ul>
+            <p><strong>海面溅落模式（应急）：</strong></p>
+            <ul>
+                <li>依靠底部包底模块加厚蜂窝橡胶和附加气囊缓冲。</li>
+                <li>应急溅落时需<strong>提前展开减速伞</strong>或<strong>气囊提前充气</strong>，将垂直速度降至≤[REDACTED:尺寸]/s，综合加速度可控制在15 g以内。</li>
+            </ul>
+
+            <h3>3.2 打捞与固定接口</h3>
+            <ul>
+                <li>在箭体不锈钢壳体上预设<strong>四个主吊点</strong>，每个吊点承载≥[REDACTED:尺寸]，满足回收船起重机吊装。</li>
+                <li>吊点结构：焊接不锈钢耳片，穿过外壳预留开口，平时由可抛弃式热防护盖板覆盖。</li>
+                <li>另设<strong>牵引缆绳系留点</strong>，便于回收船靠近后系泊。</li>
+                <li>外壳面板在吊点周围采用<strong>局部加强陶瓷</strong>防止吊装载荷破坏。</li>
+            </ul>
+
+            <h3>3.3 快速检修与模块更换</h3>
+            <ul>
+                <li><strong>单块面板更换</strong>：松开局部捆带即可更换，设计操作时间≤30 min。</li>
+                <li><strong>底部包底模块更换</strong>：通过快拆螺栓整体拆卸，设计操作时间≤2 h。</li>
+                <li><strong>充气气囊检修</strong>：通过外部维护口检查或更换。</li>
+            </ul>
+
+            <h2>四、材料与结构详细设计（概念版）</h2>
+
+            <h3>4.1 面板几何与固定</h3>
+            <ul>
+                <li><strong>圆柱迎风面</strong>：正方形陶瓷面板，边长约300 mm（量级），榫卯连接，底面凹槽容纳捆带。</li>
+                <li><strong>鼻锥段</strong>：正六边形陶瓷面板，边长约300 mm，三榫三卯，底面凹槽。</li>
+                <li><strong>底部包底</strong>：正方形面板，缓冲层加厚，约数百片。</li>
+                <li><strong>背风面</strong>：柔性矩形板，无陶瓷，外层为玄武岩布+耐高温涂层，厚度约十几毫米。</li>
+            </ul>
+
+            <h3>4.2 捆带系统</h3>
+            <ul>
+                <li>材料：氧化铝基陶瓷纤维编织带，宽度约10 mm。</li>
+                <li>预紧力：周向数十至上百牛顿，轴向稍低。</li>
+                <li>锚固：复合材料锚固块焊接或螺接至不锈钢壳体，间距约600 mm（按面板优化）。</li>
+                <li>热补偿：高温合金弹性件，并设置隔热垫片。</li>
+                <li>总长度根据面板数量确定。</li>
+            </ul>
+
+            <h3>4.3 双水仓蒸汽腔</h3>
+            <ul>
+                <li>水量：按热流匹配，约0.5–1.0 L/m²，总水量数百升。</li>
+                <li>水仓袋：玄武岩纤维编织，耐高温，双仓独立。</li>
+                <li>补水接口：地面加注，可重复使用。</li>
+            </ul>
+
+            <h2>五、重量与性能评估（公开摘要）</h2>
+
+            <h3>5.1 重量预算</h3>
+            <p>外壳总重量约<strong>[REDACTED:尺寸]</strong>，占再入质量约20%。其中热防护与缓冲层占比最大，浮力系统及结构适配次之。</p>
+
+            <h3>5.2 系统级重量抵消</h3>
+            <p>若采用海上回收，可取消或简化着陆腿、反推推进剂、精密着陆导航设备等，预计节省数吨重量。综合考虑后，海上回收能力带来的净增重约<strong>[REDACTED:尺寸]</strong>，占比约16%，在可接受范围内。</p>
+
+            <h3>5.3 性能对比</h3>
+            <table>
+                <tbody>
+                    <tr><th>维度</th><th>陆地回收版TPS</th><th>本方案（海上回收）</th></tr>
+                    <tr><td>总重量</td><td>约15 吨</td><td>约26 吨（净增约11 吨）</td></tr>
+                    <tr><td>缓冲能力</td><td>无</td><td>蜂窝橡胶+气囊+网捕</td></tr>
+                    <tr><td>浮力保障</td><td>无</td><td>附加气囊+闭孔泡沫</td></tr>
+                    <tr><td>密封防腐</td><td>一般</td><td>多层密封+耐腐蚀材料</td></tr>
+                    <tr><td>打捞接口</td><td>无</td><td>四个主吊点+系留点</td></tr>
+                    <tr><td>海上作业维护性</td><td>差</td><td>模块化面板，快速更换</td></tr>
+                    <tr><td>任务适应性</td><td>仅陆地回收轨迹</td><td>全球海域回收</td></tr>
+                </tbody>
+            </table>
+
+            <h2>六、验证计划（公开摘要）</h2>
+
+            <h3>6.1 地面试验</h3>
+            <table>
+                <tbody>
+                    <tr><th>试验项目</th><th>内容（公开口径）</th><th>目标</th></tr>
+                    <tr><td>缓冲性能</td><td>不同厚度/硬度试块冲击试验</td><td>验证吸能效率</td></tr>
+                    <tr><td>热震循环</td><td>高温↔海水淬冷，多次循环</td><td>无裂纹，强度衰减&lt;10%</td></tr>
+                    <tr><td>捆带高温蠕变</td><td>高温、持续张力</td><td>松弛率&lt;5%</td></tr>
+                    <tr><td>盐雾与海水浸泡</td><td>长期盐雾试验</td><td>无腐蚀，密封良好</td></tr>
+                    <tr><td>缩比舱段落水</td><td>缩比模型跌落试验</td><td>验证缓冲与漂浮姿态</td></tr>
+                    <tr><td>气囊浮力试验</td><td>气囊充气、加载、破损冗余</td><td>浮力达标，单囊破损仍正浮</td></tr>
+                </tbody>
+            </table>
+
+            <h3>6.2 海上验证</h3>
+            <ul>
+                <li>第一阶段：近海溅落试验，验证浮力、密封、打捞流程。</li>
+                <li>第二阶段：亚轨道飞行后海上溅落，验证热防护与回收全流程。</li>
+                <li>第三阶段：全尺寸星舰海上网捕回收验证。</li>
+            </ul>
+
+            <h2>七、结论</h2>
+            <p>本方案在V5.4-R2基础上，针对海上回收任务进行了全面完善：</p>
+            <ol>
+                <li><strong>强化浮力保障</strong>：增加附加充气气囊系统，确保箭体海上漂浮≥72小时。</li>
+                <li><strong>完善冲击缓冲</strong>：组合蜂窝橡胶、可充气气囊与回收网，峰值加速度控制在安全范围。</li>
+                <li><strong>提升密封防腐</strong>：多层密封设计，关键舱室IP68，耐盐雾寿命≥10年。</li>
+                <li><strong>优化打捞与维护</strong>：模块化面板快速更换，海上作业便捷。</li>
+                <li><strong>系统级重量可控</strong>：净增重约20吨，换取海上回收完整能力。</li>
+            </ol>
+            <p>该方案延续SINOSHOP「用最智慧的架构释放材料的极限潜能」的工程哲学，为星舰规格可复用航天器的海上回收提供了概念性技术路径。</p>
+
+            <div class="footer-sign">
+                <p><strong>编制人</strong>：SINOhotSKIN 项目总师<br>
+                    <strong>日期</strong>：2026-08-30</p>
+                <p><strong>开源声明</strong>：本文件为公开概念版，本文档采用 Apache License 2.0 开源；完整工程数据请参阅相应开源代码库。</p>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        function downloadWord() {
+            const docContent = document.getElementById('document-content');
+            const wordHTML = `
+            <html xmlns:o="urn:schemas-microsoft-com:office:office"
+                  xmlns:w="urn:schemas-microsoft-com:office:word"
+                  xmlns="http://www.w3.org/TR/REC-html40">
+            <head>
+                <meta charset="UTF-8">
+                <title>SINOhotSKIN V5.5-R1 开源概念版</title>
+                <style>
+                    body { font-family: "Georgia", "SimSun", serif; font-size: 12pt; line-height: 1.75; color: #2d2d2d; max-width: 950px; margin: 30px auto; padding: 20px; }
+                    h1 { font-size: 20pt; color: #1a3a5c; text-align: center; }
+                    h2 { font-size: 16pt; color: #1a3a5c; border-bottom: 2px solid #d4a540; padding-bottom: 6px; margin-top: 28px; }
+                    h3 { font-size: 13pt; color: #2c5f8a; }
+                    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 10pt; }
+                    th { background: #1a3a5c; color: #fff; padding: 8px 10px; }
+                    td { padding: 7px 10px; border: 1px solid #ccc; }
+                    ul, ol { margin-left: 22px; }
+                    .callout { background: #f5f1e6; border-left: 4px solid #d4a540; padding: 10px 16px; margin: 14px 0; font-style: italic; }
+                    .highlight-box { background: #fffef8; border: 1px solid #e0ddd5; padding: 14px 18px; margin: 14px 0; }
+                    .footer-sign { text-align: right; margin-top: 30px; padding-top: 15px; border-top: 1px solid #ccc; }
+                </style>
+            </head>
+            <body>
+                ${docContent.innerHTML}
+            </body>
+            </html>
+            `;
+            const blob = new Blob(['\ufeff' + wordHTML], { type: 'application/msword;charset=utf-8' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = 'SINOhotSKIN_V5.5-R1_开源概念版.doc';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(link.href);
+            const btn = document.querySelector('.btn-download');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '✅ 下载已开始！';
+            btn.style.background = 'linear-gradient(135deg, #4CAF50, #45a049)';
+            setTimeout(() => { btn.innerHTML = originalText; btn.style.background = ''; }, 2000);
+        }
+    </script>
+
+</body>
+</html>
