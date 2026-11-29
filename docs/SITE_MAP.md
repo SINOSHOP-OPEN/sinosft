@@ -19,9 +19,10 @@
 
 | 文档 | 入口 |
 |:--|:--|
-| 《SINOSFT 技术白皮书》公开版 V22.0-s | [文本](SINOSFT_公开版白皮书.md) ｜ [深蓝画卷](SINOSFT_公开版白皮书.html) ｜ [印刷本](SINOSFT_公开版白皮书.pdf) ｜ [一页摘要](SINOSFT_公开版白皮书摘要.md) |
+| 《SINOSFT 技术白皮书》公开版 V22.0-s | [文本](https://gitee.com/sinoshop/SINOSFT/blob/master/docs/SINOSFT_公开版白皮书.md) ｜ [深蓝画卷](https://sinoshop-open.github.io/webpage/sinosft-whitepaper.html) ｜ [一页摘要](https://gitee.com/sinoshop/SINOSFT/blob/master/docs/SINOSFT_公开版白皮书摘要.md) |
 | A/B/C 三系统规则（机制层公开） | [rules/](rules/) |
 | 宏观自洽验证脚本 | [verify/verify_sft_public_macro.py](../verify/verify_sft_public_macro.py) |
+| 技术开源合作站（面向工程师） | [sinosft-opensource.html](sinosft-opensource.html) |
 | 概念剖面（零参数示意） | [figures/fig01_cross_section_concept.png](../figures/fig01_cross_section_concept.png) |
 
 ## SinoTide 仓 · 关键入口
@@ -42,6 +43,16 @@
 | 《致众生和谐书》 | [harmony.html](https://sinoshop-open.github.io/webpage/harmony.html) |
 | 108 秒技术展示片 | [#film](https://sinoshop-open.github.io/webpage/#film) |
 | 验证证据 / 数据集总览 | [evidence](https://sinoshop-open.github.io/webpage/docs/evidence/index.html) ｜ [datasets](https://sinoshop-open.github.io/webpage/docs/datasets/index.html) |
+
+## 站内新增：DevLog · Archive · 真善美基座
+
+| 入口 | 说明 | 地址 |
+|:--|:--|:--|
+| 📓 DevLog · 开发日志 | 迭代叙事，含真实 FAIL 记录 | [DevLog/](DevLog/) ｜ [首篇中文](DevLog/001-真实的数据不需要包装.md) ｜ [First post EN](DevLog/001-Real-Data-Needs-No-Packaging.en.md) |
+| 📦 Archive · 历史版本档案馆 | 脱敏后的旧版文件本体 + 脱敏台账 | [Archive/](Archive/) ｜ [脱敏台账](Archive/REDACTION_REPORT.md) |
+| ✦ 真善美开源验证基座 | 真 / 善 / 美 三项独立取证 | [Truth-Goodness-Beauty_Benchmark/](Truth-Goodness-Beauty_Benchmark/) |
+
+---
 
 ## 生态延伸
 
