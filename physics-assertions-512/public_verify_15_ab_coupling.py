@@ -98,7 +98,7 @@ def assertions(results):
 
     # ── 判据三：内部微位移内部 ──
     chk(results["dz_min"] > DZ_LOWER,
-        "内部微位移存在且大于下限（有卸载行程，非刚性锁死）")
+        "内部微位移存在且大于下限（有卸载行程，非刚性锁稳）")
     chk(results["dz_max"] < DZ_UPPER,
         "内部微位移低于上限（行程内部，不越界失稳）")
     chk(results["dz_monotonic"],

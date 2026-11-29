@@ -241,13 +241,15 @@ def section_B():
 
     print()
     print("  【B5】补偿完成时间：刚性化的真正红利")
-    print("       浸没构型：落座即完成，t_comp = %.4f s（相对秒）" % T_COMP_REL)
+    print("       浸没构型：落座即完成，t_comp = %.4f 相对秒" % T_COMP_REL)
     print("       旧口径（长距离排海）：t_comp = %.0f s" % T_OLD_REL)
     print("       ⇒ 快 %.0f 倍" % (T_OLD_REL / T_COMP_REL))
     print()
-    print("       ★ 诚实的排序：刚性化的首要红利是**响应从秒级压到毫秒级**，")
-    print("         而不是精度更高 —— 精度红利见 §E。")
-    chk(T_COMP_REL < 1.0, "B5 补偿完成时间 %.4f s（< 1 s，毫秒级）" % T_COMP_REL)
+    print("       ★ 诚实的排序：刚性化的首要红利是**响应完成时间大幅压缩**：")
+    print("         相对量级 %.0f → %.4f（相对秒，无量纲化口径）"
+          "—— 而不是精度更高，精度红利见 §E。"
+          % (T_OLD_REL, T_COMP_REL))
+    chk(T_COMP_REL < 1.0, "B5 补偿完成时间 %.4f 相对秒（< 1 相对秒）" % T_COMP_REL)
     chk(T_OLD_REL / T_COMP_REL > 1000,
         "B5 比旧口径快 %.0f 倍" % (T_OLD_REL / T_COMP_REL))
 

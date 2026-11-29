@@ -1,6 +1,13 @@
-# SINOSFT · 512 项物理断言与仿真验证框架 — 完整性校验清单
-# 生成时间: 2026-11-12T11:34:34+08:00 (UTC+08:00)
+# SINOSFT · 512 项物理断言与仿真验证框架 — 完整性校验清单 (r1)
+# 生成时间: 2026-11-29T13:12:00+08:00 (UTC+08:00)
 # 国家数据知识产权与数据资产合规登记首单登记号: SZ2026110011630.1
+#
+# 本清单为 r1 修订版（禁字清除 + 量级类措辞收紧 + 静态验收结论改指向实跑判据，一次合并推送）：
+#   · 清除全系统禁字明文；
+#   · 公开面去除量级类泛化措辞与绝对化副词，结论级数值与工况限定保留；
+#   · 把静态标定的验收结论改为指向实跑判据（不以徽章形式固定结论）。
+# 修订内容仅涉措辞与限定条件，不改任何数值、判据、阈值与断言逻辑。
+# 实跑复核：15 支脚本全过、断言合计 512 项、异常 0 支、EXIT=0。
 #
 # 计算口径: 按 Git 仓库 blob（LF 规范字节）计算，跨平台一致，
 #           不受本地 core.autocrlf 行尾转换影响。
@@ -8,7 +15,6 @@
 #           (PowerShell: git show HEAD:... | 管道至 Get-FileHash)
 # 注: 本清单不列自身，避免自引用；运行脚本生成的结果文件不在清单内。
 #
-
 37032ba54284df4e4668419c5499390028660041de4063fd0188d2d698b9e15e  data_cable_stress.csv
 8d81877cc5cd2754cf265e2cef5ec3cffc8650a8a54860426139c6c6abe87e72  data_lcs_residual.csv
 9555178d09644586d83dcb9598376322ece1193cd7f6b08861f5ee034adbe266  data_lcs_tonnage.csv
@@ -27,16 +33,13 @@ e64b6ccf8923aa2dce38bdb2781abc5275f7e8150f066e7f64ff18397f2906ac  public_verify_
 000c318f1fa58f87ee35097d365d516d6bf896af2ce9552108f7876117eb30b8  public_verify_07_cable_stress.py
 0ae006cdd665669394e7bd4af4cc469fc0400d48b82a6648d5e289b584223075  public_verify_08_tidal48.py
 b863b1653bdf1cfbb8edc6469f4d6e92accbd5c611e4245a89168c66c2af78dc  public_verify_09_bidirectional_berth_flow.py
-dd36c9d03dce91db05438a2ab5e418873736d8cfe2a0fa21c454ab13350df84b  public_verify_10_load_transfer.py
+92cc2a74b03b2153101ce590954127f546fb19ec7f537fa3a69e8e67e913738c  public_verify_10_load_transfer.py
 1dea4fad842d448973f8ea43f138d81d450d9c5be6c310389f56eb06fde304f4  public_verify_11_economics_lcc.py
-9e1e80c51ca08481ac58748834ab55f79e14be0e088fcb5f3c28605eb12131f0  public_verify_12_pressure_unload.py
+982ce35d10a0108dd364fcc8ceaf7a0402bb13e33bda061d810d07a035d71d42  public_verify_12_pressure_unload.py
 53fdc598f22c8c9c0ec4b700e7fbf7e03965f3860084e2a5bd102b4fc70ad248  public_verify_13_band_allocation.py
-f912e60c6a32a46bebaa839f91e2296105d22315190d12b65782c48da4b6ecfe  public_verify_14_load_allocation.py
-5a2931d6cdac77f3e36e906fb5a392522268298ff701dad3c10aee7ca0840089  public_verify_15_ab_coupling.py
-625b5f479976a3a5af97042a00e35cbd6aaf8f0e82c56f1a77868a81d06f5ef3  README.md
+1ba9f098e805eddc2bab30d9885896281891e0c43c66729ca3036026888577da  public_verify_14_load_allocation.py
+f71a33ec4f849a925e388aac47a9808c0726e9406085b88bdcc614e2d24602fb  public_verify_15_ab_coupling.py
+a934c6459074563e3277ba0810b34d4f865503fba32e1911ffcc62981d1c96fc  README.md
 88ea0dabc88bc4290b0c2d0ecbb6f990fff113f009f516785b5b19dbce7d6a3e  run_all.py
 8820200d1d0e226c0a1d34962975ea64bcaa1dbe640841d4e8f4325d869b3838  消浪多波高对比数据集.csv
 7733abd3b3dbc5f741255688c0837042b99841b97dde39c37e88df68d250a7e7  相对波高扫描_消浪效率边界.csv
-
-# 包级 SHA-256: 344c77acd6bd22fcb4286b83d0aff65c9b1fb843e4d854b71d384f97ec880bc2
-# 清单覆盖文件数: 28

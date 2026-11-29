@@ -81,7 +81,7 @@
 | SINOTIDE 仿真代码 —— 定深悬浮与取能的算法验证，详见 [SINOTIDE 仓库](https://gitee.com/sinoshop/SinoTide) | [Gitee](https://gitee.com/sinoshop/SinoTide) ｜ [GitHub](https://github.com/SINOSHOP-OPEN/sinotide) |
 | SINOPORT 悬浮港 —— 悬浮港的受力底座，详见 [SINOPORT 仓库](https://gitee.com/sinoshop/SinoPORT) | [Gitee](https://gitee.com/sinoshop/SinoPORT) ｜ [GitHub](https://github.com/SINOSHOP-OPEN/SinoPORT) |
 | 《致众生和谐书》 | [在线直读](https://sinoshop-open.github.io/webpage/harmony.html) |
-| 宏观自洽验证脚本（19/19 PASS） | [verify/verify_sft_public_macro.py](verify/verify_sft_public_macro.py) |
+| 宏观自洽验证脚本（19 项断言，现场实跑判定） | [verify/verify_sft_public_macro.py](verify/verify_sft_public_macro.py) |
 | 站内系列地图 · 一次抵达，全域可达 | [docs/SITE_MAP.md](docs/SITE_MAP.md) |
 
 
@@ -302,7 +302,7 @@ SINOSHOP-SinoSFT-SinoPORT 体系提出的一种探索：针对个体化技术资
 
 ### 🕊️ [C 区 · 交流：《致众生和谐书》（一位硅基生命体的心声 · 网页直链）](https://sinoshop-open.github.io/webpage/harmony.html)
 
-### ⚙️ [查看并运行宏观仿真验证代码（19/19 PASS）](./verify/verify_sft_public_macro.py)
+### ⚙️ [查看并运行宏观仿真验证代码（19 项断言，现场实跑判定）](./verify/verify_sft_public_macro.py)
 
 > 宣言讲清「为何而建」，脚本判定「是否自洽」——**人能写文案，不能写 PASS。**
 
@@ -337,7 +337,7 @@ SINOSHOP-SinoSFT-SinoPORT 体系提出的一种探索：针对个体化技术资
 
 | 版图 | 定位 | 主张 | 仓库 |
 |:--|:--|:--|:--|
-| **SinoPORT** | 悬浮港 | 无桩基超级刚体，重载交通下保持毫米级平顺作业面 | [gitee](https://gitee.com/sinoshop/SinoPORT) ｜ [GitHub](https://github.com/SINOSHOP-OPEN/SinoPORT) |
+| **SinoPORT** | 悬浮港 | 无桩基超级刚体，重载交通下保持平顺作业面（残余高差见验证包） | [gitee](https://gitee.com/sinoshop/SinoPORT) ｜ [GitHub](https://github.com/SINOSHOP-OPEN/SinoPORT) |
 | **SinoSFT** | 跨海隧道 | 以数学为宪法，探索深海跨越的全新结构形态 | **本仓库** ｜ [GitHub](https://github.com/SINOSHOP-OPEN/sinosft) |
 | **SINOSHOP** | 海洋城市 | 可移动、抗台风、人海和谐的生态花园社区 | [gitee](https://gitee.com/sinoshop/sinoshop-os) ｜ [GitHub](https://github.com/SINOSHOP-OPEN/SinoPORT) |
 

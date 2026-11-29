@@ -330,7 +330,7 @@ footer.site .ver{font-weight:600;color:var(--text-main)}
       <ol class="tech-list">
         <li><strong>A</strong> 悬浮红树林防波堤消浪发电技术 —— 防波堤外侧的浪，被挡在内部之外；</li>
         <li><strong>B</strong> 浮体高度恒定潮汐发电技术 —— 零耗能、自适应潮汐起伏、持续发电；</li>
-        <li><strong>C</strong> 动态载荷抵消系统技术 —— 重载列车驶入，路面起伏被控制在毫米级；</li>
+        <li><strong>C</strong> 动态载荷抵消系统技术 —— 重载列车驶入，路面起伏被有效抑制（量化结论见验证包）；</li>
         <li><strong>D</strong> 扁椭圆柱体隧道标准模块 —— 同平面容纳轨道交通与公路车道；</li>
         <li><strong>E</strong> 浮体结构分段下沉避险防海啸系统 —— 预警期内整体下沉避险、恢复交通；</li>
         <li><strong>F</strong> 悬浮木桩平台式引桥地基系统 —— 悬浮防地震减灾；</li>
@@ -476,7 +476,7 @@ footer.site .ver{font-weight:600;color:var(--text-main)}
     <h3>▲ 验证 · 自己跑一遍</h3>
     <ul>
       <li>512 项物理断言一键复现：<code>physics-assertions-512/run_all.py</code> —— 对本仓库公布的每个数字独立复算，全部通过退出码为 0。</li>
-      <li>宏观拓扑自洽验证：<code>verify/verify_sft_public_macro.py</code> —— 19/19 PASS。</li>
+      <li>宏观拓扑自洽验证：<code>verify/verify_sft_public_macro.py</code> —— 19 项断言，现场实跑判定。</li>
       <li>「人可以写文案，不能写 PASS」—— 所以 PASS 由脚本写。</li>
     </ul>
   </div>

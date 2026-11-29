@@ -5,7 +5,7 @@ SINOPORT 公开版验证脚本 10 · 承载方卸载转移机制（流体承载�
 公开可运行版本 —— 图 16 镇楼图的全部结论由本脚本判定。
 
 ★ 发布红线声明（本脚本自身即是红线守门人）
-  · 本脚本**只暴露无量纲化后的对外结论**：相对百分比、毫米级残余高差、
+  · 本脚本**只暴露无量纲化后的对外结论**：相对百分比、已公布的残余高差数值、
     位移容许限值、消除率、裕度倍数。
   · 本脚本**不包含**任何内部配置参数：几何尺寸、容积、吨位、
     材料规格、承载能力、内部压力等配置项一律不出现。
@@ -33,7 +33,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 RHO = 1025.0                 # kg/m³ 海水密度
 G = 9.81                     # m/s²
 TOL_DISP_MM = 18.0           # mm 位移容许限值（判据上限）
-ROAD_CLEARANCE_MM = 0.170    # mm 对外公布的残余高差（毫米级）
+ROAD_CLEARANCE_MM = 0.170    # mm 对外公布的残余高差（准静态满载包络代表值）
 ELIM_THRESHOLD_PCT = 99.0    # % 冲击消除率下限
 LAG_MISMATCH = 0.06          # 行驶工况时间不同步残余比例（既有口径）
 TAU_COMP = 0.8               # s 预置补偿时间常数
@@ -99,7 +99,7 @@ def assertions(results):
 
     # ① 对外公布的两个核心数字必须可复现
     chk(abs(results["on_residual_mm"] - ROAD_CLEARANCE_MM) < 1e-9,
-        "对外口径：残余高差 = %.3f mm（毫米级，肉眼不可见）"
+        "对外口径：残余高差 = %.3f mm（准静态满载包络代表值，肉眼不可见）"
         % results["on_residual_mm"])
     chk(results["elim_pct"] > ELIM_THRESHOLD_PCT,
         "对外口径：冲击消除率 = %.4f%% > %.0f%%"
@@ -163,7 +163,7 @@ def assertions(results):
 
     # ── 红线：数值形态检查（不看字面值，只看「不该出现的量级形态」）──
     #   ① 不应出现几何尺寸形态（xx×xx m / xx m² / xx m³）
-    #   ② 不应出现吨位形态（xxx 吨 / xxx t）——除已声明的公开毫米级值
+    #   ② 不应出现吨位形态（xxx 吨 / xxx t）——除已声明的公开残余高差数值
     import re
     dim_hits = re.findall(r"\d+\s*[×xX]\s*\d+\s*(?:m|m²|m³|米)", txt)
     chk(not dim_hits,
@@ -204,11 +204,11 @@ def main():
     print()
 
     base = levels[str(1.0)]
-    print("  ★ 满载包络结论：冲击消除率 %.4f%%，残余高差 %.3f mm（毫米级）"
+    print("  ★ 满载包络结论：冲击消除率 %.4f%%，残余高差 %.3f mm（准静态满载包络代表值）"
           % (base["elim_pct"], base["on_mm"]))
     print("  ★ 对外话术可直接引用：")
     print("     「在设定安全载荷包络内，冲击消除率 > 99%，"
-          "路面残余高差始终锁定在毫米级（0.170 mm），肉眼不可见。」")
+          "准静态满载包络内，路面残余高差收敛至 0.170 mm，肉眼不可见。」")
     print()
 
     results = dict(
@@ -226,7 +226,7 @@ def main():
             boundaries=[
                 "LEVEL-0 机级筛选计算，不替代物理实测",
                 "18 mm 位移容许限值适用于准静态工况；行驶/瞬态属平顺性域",
-                "残余高差为对外公布的毫米级代表性值，非全工况包络",
+                "残余高差为对外公布的代表值，非全工况包络",
                 "本脚本不构成工程承诺，不得外推至未列出的载荷组合"]))
 
     ok, fail, lines = assertions(results)
