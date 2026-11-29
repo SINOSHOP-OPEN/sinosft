@@ -84,8 +84,8 @@ Seek truth from facts, design our ocean homeland, and benefit all beings.
 >
 > **We publish our FAIL records too** — an engineering project that only reports good news is not worth reviewing.
 >
-> **[→ DevLog 000: Opening Statement · From Mind to Reality →](DevLog/000-Opening-Statement.en.md) ｜ [First post EN · 7 real FAIL records →](DevLog/001-Real-Data-Needs-No-Packaging.en.md)(DevLog/001-Real-Data-Needs-No-Packaging.en.md)**
-> ｜ [中文 →](DevLog/001-真实的数据不需要包装.md) ｜ **[→ Archive (with redaction ledger) →](Archive/)**
+> **[→ DevLog 首页 · 全部日志 →](https://sinoshop-open.github.io/webpage/devlog/index.html)** ｜ **[→ DevLog 000: Opening Statement · From Mind to Reality →](https://sinoshop-open.github.io/webpage/devlog/000-opening-statement.en.html) ｜ [First post EN · 7 real FAIL records →]https://sinoshop-open.github.io/webpage/devlog/001-real-data-needs-no-packaging.en.html**
+> ｜ [中文 →](https://sinoshop-open.github.io/webpage/devlog/001-real-data-needs-no-packaging.html) ｜ **[→ Archive (with redaction ledger) →](Archive/)**
 
 <!-- SINOSFT DEVLOG ENTRY:END -->
 

@@ -48,7 +48,7 @@
 
 | 入口 | 说明 | 地址 |
 |:--|:--|:--|
-| 📓 DevLog · 开发日志 | 迭代叙事，含真实 FAIL 记录 | [站内页面 · 从心念到现实](https://www.sinosft.com/devlog.html) ｜ [DevLog/](DevLog/) ｜ [开篇语](DevLog/000-开篇语.md) ｜ [第一篇中文](DevLog/001-真实的数据不需要包装.md) ｜ [First post EN](DevLog/001-Real-Data-Needs-No-Packaging.en.md) |
+| 📓 DevLog · 开发日志 | 迭代叙事，含真实 FAIL 记录 | [站内页面 · 从心念到现实](https://sinoshop-open.github.io/webpage/devlog/index.html) ｜ [开篇语](https://sinoshop-open.github.io/webpage/devlog/000-opening-statement.html) ｜ [第一篇中文](https://sinoshop-open.github.io/webpage/devlog/001-real-data-needs-no-packaging.html) ｜ [First post EN](https://sinoshop-open.github.io/webpage/devlog/001-real-data-needs-no-packaging.en.html) |
 | 📦 Archive · 历史版本档案馆 | 脱敏后的旧版文件本体 + 脱敏台账 | [Archive/](Archive/) ｜ [脱敏台账](Archive/REDACTION_REPORT.md) ｜ [证据库台账](DevLog/records/RECORDS_LEDGER.md) |
 | ✦ 真善美开源验证基座 | 真 / 善 / 美 三项独立取证 | [Truth-Goodness-Beauty_Benchmark/](Truth-Goodness-Beauty_Benchmark/) |
 
