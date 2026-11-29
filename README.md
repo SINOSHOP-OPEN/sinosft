@@ -316,7 +316,7 @@ SINOSHOP-SinoSFT-SinoPORT 体系提出的一种探索：针对个体化技术资
 
 | 版图 | 定位 | 主张 | 仓库 |
 |:--|:--|:--|:--|
-| **SinoPORT** | 悬浮港 | 无桩基超级刚体，重载交通下保持毫米级平顺作业面 | [gitee](https://gitee.com/sinoshop/SinoPORT) ｜ [GitHub](https://github.com/SINOSHOP-OPEN/SinoPORT) |
+| **SinoPORT** | 悬浮港 | 无桩基超级刚体，重载交通下保持平顺作业面（残余高差见验证包） | [gitee](https://gitee.com/sinoshop/SinoPORT) ｜ [GitHub](https://github.com/SINOSHOP-OPEN/SinoPORT) |
 | **SinoSFT** | 跨海隧道 | 以数学为宪法，探索深海跨越的全新结构形态 | **本仓库** ｜ [GitHub](https://github.com/SINOSHOP-OPEN/sinosft) |
 | **SINOSHOP** | 海洋城市 | 可移动、抗台风、人海和谐的生态花园社区 | [gitee](https://gitee.com/sinoshop/sinoshop-os) ｜ [GitHub](https://github.com/SINOSHOP-OPEN/SinoPORT) |
 
