@@ -1,0 +1,27 @@
+# 512 项验证包 · 现场实跑记录（可复现）
+# 运行环境: Scripts
+# run_all.py 退出码: 0
+# 脚本数: 15  断言合计: 512  非零退出脚本数: 0
+# 说明: 退出码为唯一验收判据；本记录由现场运行产生，非预写
+# ---- 实跑输出 ----
+SINOSFT · 512 项物理断言与仿真验证框架
+--------------------------------------------------------------------
+  public_verify_01_wave_attenuation_381m.py      exit=0   16 项
+  public_verify_02_lcs_load_cancellation.py      exit=0   37 项
+  public_verify_03_tidal_height_constant.py      exit=0   38 项
+  public_verify_04_wave_multilevel.py            exit=0   19 项
+  public_verify_05_lcs_tonnage.py                exit=0   43 项
+  public_verify_06_composite_material.py         exit=0   25 项
+  public_verify_07_cable_stress.py               exit=0   47 项
+  public_verify_08_tidal48.py                    exit=0   35 项
+  public_verify_09_bidirectional_berth_flow.py   exit=0   51 项
+  public_verify_10_load_transfer.py              exit=0   33 项
+  public_verify_11_economics_lcc.py              exit=0   50 项
+  public_verify_12_pressure_unload.py            exit=0   66 项
+  public_verify_13_band_allocation.py            exit=0   19 项
+  public_verify_14_load_allocation.py            exit=0   17 项
+  public_verify_15_ab_coupling.py                exit=0   16 项
+--------------------------------------------------------------------
+脚本 15 支 | 断言合计 512 项 | 异常 0 支
+结论: 全部通过
+

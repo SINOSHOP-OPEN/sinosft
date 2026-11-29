@@ -1,3 +1,30 @@
+<!-- SINOSFT OPEN MANIFESTO:BEGIN -->
+
+<div align="center">
+
+## 《SinoSFT 开源宣言》
+
+**碳硅共生 · 以真善美为导向 · 创造物质与精神双重价值**
+
+在人机共创中吸收硅基能量，以真善美为导向，创造物质与精神双重价值。
+
+<br>
+
+### 十二字篝言
+
+**格物、致知、静心、诚意、修身、齐家**
+
+创建真善美意识，推动能量流转。
+实事是是，设计海洋家园，福洋众生。
+
+<br>
+
+**`[Carbon_Intuition]` 人类直觉 · `[Silicon_Verification]` 算力验证 · `[Truth_Enforced]` 真善美拦截纠错**
+
+</div>
+
+<!-- SINOSFT OPEN MANIFESTO:END -->
+
 <!-- SINOSHOP GALAXY NAV:BEGIN -->
 
 > 🌐 [项目官网](https://sinoshop-open.github.io/webpage/) ｜ 🚀 [SINOSFT 主仓](https://gitee.com/sinoshop/SINOSFT) ｜ 🌊 [SINOTIDE 算法仓](https://gitee.com/sinoshop/SinoTide) ｜ ⚓ [SINOPORT 悬浮港](https://gitee.com/sinoshop/SinoPORT) ｜ 🧪 [代码仿真验证仓](https://gitee.com/sinoshop/Sinoport-public)
@@ -107,8 +134,7 @@ Investigate things, extend knowledge, calm the mind, be sincere, cultivate onese
 
 <b>我们把 FAIL 也发出来</b> —— 因为一个只报喜的工程，不值得被复核。
 
-**[→ DevLog 首篇：真实的数据，不需要包装（含 7 条真实 FAIL 记录）→](DevLog/001-真实的数据不需要包装.md)**
-**[→ English →](DevLog/001-Real-Data-Needs-No-Packaging.en.md)** ｜ **[→ 历史档案馆（含脱敏台账）→](Archive/)**
+**[→ DevLog 000 开篇语 · 从心念到现实 →](DevLog/000-开篇语.md)** ｜ **[→ 第一篇 · 7 条真实 FAIL 记录 →](DevLog/001-真实的数据不需要包装.md)** ｜ **[→ Opening Statement EN →](DevLog/000-Opening-Statement.en.md)** ｜ **[→ First post EN →](DevLog/001-Real-Data-Needs-No-Packaging.en.md)** ｜ **[→ 历史档案馆（含脱敏台账）→](Archive/)**
 
 <sub>DevLog = the iteration narrative · Archive = the redacted originals, so the narrative can be cross-checked</sub>
 
