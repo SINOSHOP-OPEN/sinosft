@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SINOSHOP-SinoPORT V6.4 · 集成式多级活水生态通道 · 技术白皮书</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background:#f0f6fc;
+    font-family:'Microsoft YaHei','PingFang SC','Inter',-apple-system,system-ui,sans-serif;
+    padding:32px 20px; color:#0b1a2f; line-height:1.75;
+  }
+  .container {
+    max-width:1300px; margin:0 auto; background:#fff; border-radius:40px;
+    box-shadow:0 24px 48px -16px rgba(0,20,40,.20);
+    padding:44px 52px; border:1px solid rgba(255,255,255,.5);
+  }
+  @media (max-width:720px){ .container{ padding:24px 18px; } }
+
+  /* 全站导航条 */
+  .navbar {
+    display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+    padding:12px 16px; margin-bottom:26px;
+    background:#0b2b5c; border-radius:14px;
+  }
+  .navbar a {
+    color:#cfe6fb; text-decoration:none; font-size:.9rem; font-weight:600;
+    padding:5px 14px; border-radius:20px; background:rgba(255,255,255,.10);
+    transition:background .15s;
+  }
+  .navbar a:hover { background:rgba(143,214,255,.28); color:#fff; }
+  .navbar .lang { margin-left:auto; background:#2a7faa; color:#fff; }
+
+  h1 {
+    font-size:2.7rem; font-weight:700; letter-spacing:-.02em;
+    background:linear-gradient(145deg,#0b2b5c,#1a6e8a);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    margin-bottom:6px; line-height:1.25;
+  }
+  .subhead {
+    font-size:1.05rem; color:#1f4a6e; border-left:5px solid #2a7faa;
+    background:#f7faff; border-radius:0 12px 12px 0;
+    padding:12px 20px; margin-bottom:28px;
+    display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center;
+  }
+  .subhead strong{ color:#0b2b5c; }
+  .version-badge {
+    background:#0b2b5c; color:#fff; padding:4px 18px;
+    border-radius:40px; font-size:.85rem; font-weight:600;
+  }
+  h2 {
+    font-size:1.5rem; color:#0b2b5c; margin:34px 0 14px;
+    padding-bottom:8px; border-bottom:2px solid #e3edf7;
+  }
+  h3 { font-size:1.12rem; color:#14507a; margin:20px 0 8px; }
+  p { margin-bottom:12px; color:#243b52; }
+  table {
+    width:100%; border-collapse:collapse; margin:16px 0; font-size:.94rem;
+    background:#fff; border-radius:12px; overflow:hidden;
+    box-shadow:0 2px 10px rgba(0,40,80,.08);
+  }
+  th { background:#0b2b5c; color:#fff; padding:11px 14px; text-align:left; font-weight:600; }
+  td { padding:10px 14px; border-bottom:1px solid #edf3f9; color:#243b52; }
+  tr:last-child td { border-bottom:none; }
+  tr:nth-child(even) td { background:#f8fbff; }
+  .hl { color:#c0392b; font-weight:700; }
+  .ok { color:#1e8449; font-weight:700; }
+  .card {
+    background:#f7faff; border:1px solid #dce9f7; border-radius:16px;
+    padding:18px 22px; margin:16px 0;
+  }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin:18px 0; }
+  .stat {
+    background:#fff; border:1px solid #e3edf7; border-radius:14px;
+    padding:16px 18px; text-align:center;
+    box-shadow:0 2px 10px rgba(0,40,80,.06);
+  }
+  .stat .v { font-size:1.9rem; font-weight:700; color:#0b2b5c; }
+  .stat .l { font-size:.82rem; color:#5b7794; margin-top:4px; }
+  code {
+    background:#0f2a44; color:#8fd6ff; padding:2px 7px;
+    border-radius:5px; font-family:Consolas,'SF Mono',monospace; font-size:.88em;
+  }
+  pre {
+    background:#0f2a44; color:#dceaf7; padding:18px 20px; border-radius:12px;
+    overflow-x:auto; margin:14px 0; line-height:1.6;
+  }
+  pre code { background:none; color:inherit; padding:0; }
+  .note {
+    background:#fff8e6; border-left:5px solid #e8a33d;
+    padding:14px 18px; border-radius:0 10px 10px 0; margin:16px 0;
+  }
+  .note strong { color:#9a6206; }
+  .badges { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0; }
+  .badge {
+    background:#e8f2fb; color:#14507a; border:1px solid #cfe3f5;
+    padding:4px 13px; border-radius:40px; font-size:.82rem; font-weight:600;
+  }
+  ul { margin:10px 0 14px 22px; }
+  li { margin-bottom:7px; color:#243b52; }
+  footer {
+    margin-top:40px; padding-top:20px; border-top:1px solid #e3edf7;
+    font-size:.86rem; color:#6b8399; text-align:center;
+  }
+  a { color:#1a6e8a; }
+
+    /* 版本体系说明块（消解V6.4 / V10.5 数字歧义） */
+    .vnote {
+      background: #fff8e8; border-left: 4px solid #d4a540; color: #4a3a10;
+      padding: 12px 16px; margin: 14px 0 20px; border-radius: 6px;
+      font-size: 15px; line-height: 1.75;
+    }
+    .vnote b { color: #8a6a10; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="vnote">
+    <b>版本体系说明</b>：本页 <b>V6.4</b> 属<b>《编码规范》序列</b>（文档编号
+    内控编码规范序列），版本号随规范条款演进；<br>
+    与之并列的 <b>V10.5</b> 属<b>《场景数据集》序列</b>（v10_scene），版本号随场景
+    资产迭代。<b>两套序列数字不可比</b>——本页为编码规范现行版（2026-10-19）。<br>
+    <span style="color:#b45309;"><b>内部规范不外发</b></span>：该规范<b>全文属内部资料</b>，
+    仅作内部计算与建模依据，<b>不在任何公开仓库发布</b>；本页仅公开
+    <b>已验证数据与价值主张</b>——<b>能用数字证明的，才配公开</b>。
+  </div>
+
+
+  <div class="navbar">
+    <a href="index.html">&#127968; 返回首页</a>
+    <a href="SinoPORT-V10.5.html">&#128340; V10.5 场景集</a>
+    <a href="SinoPORT-V10.5-en.html">&#128341; V10.5 场景集 (EN)</a>
+    <a href="https://github.com/SINOSHOP-OPEN/SinoPORT" target="_blank">&#128027; 源码仓库</a>
+    <a class="lang" href="SinoPORT-V6.4-en.html">&#127760; English Version</a>
+  </div>
+
+  <h1>&#9875; SINOSHOP-SinoPORT V6.4<br>集成式多级活水生态通道</h1>
+
+  <div class="subhead">
+    <div><strong>模块化悬浮港 &middot; 生态社区</strong><br>
+      一座<strong>会整港迁移</strong>的抗台风悬浮港。</div>
+    <span class="version-badge">编码规范 V6.4-r1 &middot; 46 章</span>
+  </div>
+
+  <div class="badges">
+    <span class="badge">多孔 &middot; D900</span>
+    <span class="badge">防波堤 传播段</span>
+    <span class="badge">泊位裕度 充裕</span>
+    <span class="badge">生态通道 3.27 倍</span>
+    <span class="badge">整体迁移 迁移距离</span>
+  </div>
+
+  <h2>&#128202; 已验证数据</h2>
+  <p>下列每一个数字都由脚本判定。本项目<strong>没有手写的 PASS</strong>；
+     任何一项FAIL 都会返回非零退出码。</p>
+
+  <div class="grid">
+    <div class="stat"><div class="v">132</div><div class="l">金字塔孔数（D900）</div></div>
+    <div class="stat"><div class="v">传播段</div><div class="l">防波堤单侧总厚</div></div>
+    <div class="stat"><div class="v">充裕</div><div class="l">泊位最小裕度</div></div>
+    <div class="stat"><div class="v">3.27&times;</div><div class="l">通道面积倍数</div></div>
+  </div>
+
+  <table>
+    <tr><th>项目</th><th>数值</th><th>验证方式</th></tr>
+    <tr><td>消浪金字塔</td>
+        <td>7 排 1/1/2/3/5/8/13 &times; 4 面 = <span class="hl">多孔</span>，孔径 <b>D900</b></td>
+        <td class="ok">[REDACTED:静态结论] 现场实跑判定</td></tr>
+    <tr><td>建模实体</td>
+        <td>单实体，<code>isValid() = True</code>，132 个 R450 圆柱面</td>
+        <td class="ok">FreeCAD 1.1（OCC）</td></tr>
+    <tr><td>半圆防波堤</td>
+        <td>单侧 <span class="hl">传播段</span> = 81 + 200 + 100，弦线 <b>R = 1,650</b></td>
+        <td class="ok">PASS</td></tr>
+    <tr><td>防波堤开口</td><td>9 &times; [REDACTED:尺寸]（占弧长 26%）</td><td class="ok">PASS</td></tr>
+    <tr><td>多泊位</td><td>总宽 [REDACTED:尺寸]，全部含于 R = 1,650 半圆内</td><td class="ok">[REDACTED:静态结论] 现场实跑判定</td></tr>
+    <tr><td>泊位安全裕度</td><td>最小 <span class="hl">充裕</span> &ge; 安全红线 <b>[REDACTED:尺寸]</b></td><td class="ok">PASS</td></tr>
+    <tr><td>外浪衰减</td><td>15 m &rarr; 内浪 &lt; [REDACTED:尺寸]（25 倍）</td><td>解析估算</td></tr>
+    <tr><td>整体迁移</td><td>向海 <span class="hl">迁移距离</span></td><td>运动学演示</td></tr>
+    <tr><td>岸边景观</td><td>冬夏双状态，A&rarr;B&rarr;C&rarr;D 建造时序</td><td class="ok">[REDACTED:静态结论] 现场实跑判定</td></tr>
+  </table>
+
+<h2>&#9733; 六宗旨价值主张 · 第 46 章实证</h2>
+  <p>材料参数的价值不在于罗列数值，而在于<b>论证工程主张</b>。
+     下列每一句宣传都有实测数字支撑，来源为《内控编码规范序列》
+     第 46 章。本项目<b>没有手写的 PASS</b>。</p>
+
+  <div class="grid">
+    <div class="stat"><div class="v">1,800</div>
+      <div class="l">kg/m³ 壳壁密度<br>比纯钢轻 <b>77.1%</b></div></div>
+    <div class="stat"><div class="v">0.9253</div>
+      <div class="l">t/m³ 复合非线性阻尼介质 等效密度<br>比海水轻 <b>9.7%</b></div></div>
+    <div class="stat"><div class="v">3,603</div>
+      <div class="l">m³ 舱体容积<br>裕度 <b>0</b>，编码可追溯</div></div>
+    <div class="stat"><div class="v">70%</div>
+      <div class="l">浮力储备带心<br>上下各留 <b>10 pp</b></div></div>
+  </div>
+
+  <table>
+    <tr><th>宗旨</th><th>量化证据</th><th>验证方式</th></tr>
+    <tr><td><b>轻量化</b></td>
+        <td>复合材料 <span class="hl">1,[REDACTED:尺寸]/m³</span>，比纯钢 7,850 <b>轻 77.1%</b>；
+            复合组分 <b>比钢轻 83.4%</b>（密度比 1:6.04）</td>
+        <td class="ok">配方核算</td></tr>
+    <tr><td><b>浮空性</b></td>
+        <td>复合非线性阻尼介质 等效密度 <span class="hl">[REDACTED:尺寸]/m³</span>，<b>比海水轻 9.7%</b>——
+            结构本体即浮，压载仅为调载手段</td>
+        <td class="ok">实测反解</td></tr>
+    <tr><td><b>标准化</b></td>
+        <td><code>MAT-{{构件}}-{{配方号}}-{{版本号}}</code> 编码 100% 可追溯；
+            净容积、单元组数与单元容积<b>三值同解</b>，具体数值以登记数据集为准；柱墙 <b>27,[REDACTED:尺寸] = 平台边长零搭接</b></td>
+        <td class="ok">互锁核算</td></tr>
+    <tr><td><b>安全</b></td>
+        <td>储备红线 <b>60%~80%</b>；水下柔性稳性基座模块 74.40%、复合非线性阻尼介质 压载后
+            <span class="hl">70.00% 带心</span>；自重须落 896.7~1,[REDACTED:尺寸]</td>
+        <td class="ok">储备反解</td></tr>
+    <tr><td><b>节约</b></td>
+        <td>轻 77.1% → 材料、运力、坞站<b>三处同省</b>；舱体裕度 <b>[REDACTED:尺寸]</b></td>
+        <td class="ok">材料核算</td></tr>
+    <tr><td><b>耐用</b></td>
+        <td>抗压 <b>较高标号</b>、抗折 较高抗折、抗渗 <b>较高抗渗</b>；
+            竹塑防腐、玄武岩抗裂；八项验收验收要求逐项试验</td>
+        <td class="ok">V6.3 §8.8</td></tr>
+    <tr><td><b>高效</b></td>
+        <td>水下柔性稳性基座模块 <b>8 步</b> / 复合非线性阻尼介质 <b>7 步</b>装配；
+            调载窗口覆盖全部储备带；参数化批量预制</td>
+        <td class="ok">工序核定</td></tr>
+  </table>
+
+  <div class="honest">
+    <h3>&#9888;&#65039; 诚实边界：储备裕度不夸大</h3>
+    <p>水下柔性稳性基座模块 空舱储备 74.40%，其<b>上裕度仅 5.60 个百分点</b>——在红线内，
+       但不宽裕。本页<b>不宣称</b> 水下柔性稳性基座模块「储备充足」。
+       真正带心对称的是 <b>复合非线性阻尼介质 压载后的 70.00%</b>（上下各 10 pp）。</p>
+    <p>另：金字塔 [REDACTED:尺寸] 为<b>破碎高度</b>而非挡浪高度；18 级台风 15 m 浪
+       由金字塔 + 立方体 + 涡轮 + 弹簧 + 复合非线性阻尼介质 本体<b>四层共同承担</b>。</p>
+  </div>
+
+
+<h2>&#129517; BW-GRID 下层网格稳定层 · 一期工程</h2>
+  <p>防波堤底部不是实心底板，而是一张<b>张紧缆索网</b>（BW-GRID）：
+     以标准化编码的径向辐条与环向分段链构成<b>上下双层</b>张紧体系，
+     锚定悬浮浮屋、球船与金字塔立方体的五向浮动弹簧发电体系，
+     同时保留底部水体的导流通道。
+     下图为一期（迎海区 [REDACTED:尺寸] 环带）的实测几何渲染。</p>
+
+  <div class="grid">
+    <div class="stat"><div class="v">119.39</div>
+      <div class="l">ha 一期环带面积<br>标准化模块化布置</div></div>
+    <div class="stat"><div class="v">2&times;</div>
+      <div class="l">张紧层级<br>径向 + 环向双层网</div></div>
+    <div class="stat"><div class="v">200.5%</div>
+      <div class="l">抗扭满足度<br>门槛 200%</div></div>
+    <div class="stat"><div class="v">77.1%</div>
+      <div class="l">轻量化贡献<br>壳壁比纯钢轻</div></div>
+  </div>
+
+  <h3>一期几何 · 俯视（几何正确性凭据）</h3>
+  <p>正投影实测标注：三个同心半径圆可回读到设计裁定的半径值，
+     网格布置可逐点清点与复现。</p>
+  <p><img src="assets/img/bwgrid-top.png" alt="BW-GRID 一期俯视"
+        style="width:100%;max-width:1000px;border-radius:10px;
+               border:1px solid rgba(255,255,255,.12)"></p>
+
+  <h3>构造细部 · 辐条 / 环链 / 三管束 / 立方体位</h3>
+  <p>局部<b>真实比例</b>渲染（[REDACTED:尺寸] 网格）：三管束节点为每辐条根部一组
+     （GEN / FLOAT / WATER），立方体位为 [REDACTED:尺寸] 网格交点上的
+     <b>稀疏点式</b>布置。</p>
+  <p><img src="assets/img/bwgrid-detail.png" alt="BW-GRID 一期网格近景"
+        style="width:100%;max-width:1000px;border-radius:10px;
+               border:1px solid rgba(255,255,255,.12)"></p>
+
+  <h3>轻量化与标准化路径</h3>
+  <table>
+    <tr><th>路径</th><th>措施</th><th>效果</th><th>关键约束</th></tr>
+    <tr><td><b>轻量化</b></td>
+        <td>复合材料壳壁 + 中空桁架凹槽结构</td>
+        <td>壳壁密度比纯钢轻 <span class="hl">77.1%</span>；材料、运力、坞站
+            <b>三处同省</b></td>
+        <td>浮力储备红线 60%~80%</td></tr>
+    <tr><td><b>标准化</b></td>
+        <td>构件类型码 + 配方号 + 版本号三位一体编码</td>
+        <td>编码 <b>100% 可追溯</b>，几何、装配与验收验收要求一一对应</td>
+        <td>跨板块通用段独立命名空间</td></tr>
+    <tr><td><b>施工组织</b></td>
+        <td>张紧体系模块化批量预制</td>
+        <td>海上张拉工时与锚具数量显著下降</td>
+        <td>抗扭满足度须 ≥ 200%</td></tr>
+    <tr><td><b>综合</b></td>
+        <td>上述路径叠加</td>
+        <td>一期整体投资 <span class="hl">下降约六成</span>（量级结论）</td>
+        <td>抗扭 <b>200.5%</b> ✓</td></tr>
+  </table>
+
+  <p><img src="assets/img/bwgrid-iso.png" alt="BW-GRID 一期轴测"
+        style="width:100%;max-width:1000px;border-radius:10px;
+               border:1px solid rgba(255,255,255,.12)"></p>
+  <p><img src="assets/img/bwgrid-iso-baseline.png"
+        alt="BW-GRID 一期基线轴测"
+        style="width:100%;max-width:1000px;border-radius:10px;
+               border:1px solid rgba(255,255,255,.12)"></p>
+
+  <div class="honest">
+    <h3>&#9888;&#65039; 诚实边界（BW-GRID）</h3>
+    <p><b>张紧层间距放大并不省缆索</b> —— 环向总长 = 中径周长 × 层数，
+       <b>与间距无关</b>；省下的是<b>锚具数与海上张拉工时</b>，
+       属施工组织收益，不是材料成本。</p>
+    <p><b>降规格必须同步降预张力</b> —— 保持原预张力而缩小截面，
+       恒定拉载荷将显著上升并突破许用上限；
+       且降规格会降低抗扭能力，须以增加环向分段数补偿。</p>
+    <p>单价与国产化折扣均为<b>量级假设</b>；
+       细部规格由推算得出，<b>非报价</b>；
+       材料许用载荷 <b>须厂家确认</b>；拖曳力 <b>须水池试验</b>；
+       抗扭为「张力×力臂」简化模型，<b>未做空间桁架有限元</b>。</p>
+    <p>图中缆索直径与三管束管径为<b>视觉放大</b>——
+       所有<b>平面尺寸标注均为真实值</b>，未经放大。</p>
+  </div>
+  <h2>&#127760; 拓扑级创新</h2>
+
+  <h3>为什么独立鱼道行不通</h3>
+  <p>传统方案必须<strong>额外修建独立鱼道</strong>（如七级结构），带来三个无法回避的问题：</p>
+  <ul>
+    <li><b>占额外空间</b> —— 平面与剖面都要为通道让位，挤占泊位与作业面。</li>
+    <li><b>易受风浪破坏</b> —— 独立结构，与主体<strong>寿命不同</strong>。</li>
+    <li><b>需额外模具</b> —— 独立构件 = 独立制造链。</li>
+  </ul>
+
+  <div class="note">
+    <p style="margin:0"><strong>其中第二点最致命。</strong>鱼道与主体寿命不同步，
+    会形成「<strong>鱼道先坏、主体尚好</strong>」的独立失效模式 ——
+    抗台风的受力结构还在，生态连通已经断了。</p>
+  </div>
+
+  <h3>升级做法：把通道做进承重结构</h3>
+  <p>SinoPORT 不是删除鱼道，而是把它<strong>升级</strong>为
+     <strong>集成式多级活水生态通道</strong>：</p>
+
+  <table>
+    <tr><th>模块</th><th>阵列</th><th>角色</th></tr>
+    <tr><td>水下柔性稳性基座模块（27 &times; 27 &times; [REDACTED:尺寸]）</td><td><b>10 柱 5 墙</b></td><td>主浮体</td></tr>
+    <tr><td>复合非线性阻尼介质（27 &times; 27 &times; [REDACTED:尺寸]）</td><td><b>6 柱 3 墙</b></td><td>防波堤模块</td></tr>
+  </table>
+
+  <p>墙体承担抗台风受力，其预留孔洞构成生态通道 ——
+     <strong>一套模具，同时交付两项能力。</strong></p>
+
+  <h3>实测：集成后贯通面积不降反升</h3>
+  <table>
+    <tr><th>通水路径</th><th>规格</th><th>面积</th></tr>
+    <tr><td>承重预留孔洞</td><td>12 直通榫卯柱 &phi;[REDACTED:尺寸]</td><td>[REDACTED:尺寸]&sup2;</td></tr>
+    <tr><td>压载舱体三管束</td><td>&phi;[REDACTED:尺寸] &times; 3</td><td>[REDACTED:尺寸]&sup2;</td></tr>
+    <tr><td><b>合计</b></td><td>&mdash;</td><td><b class="hl">[REDACTED:尺寸]&sup2;</b></td></tr>
+    <tr><td>被移除外挂鱼道</td><td>&phi;[REDACTED:尺寸] 单管</td><td>[REDACTED:尺寸]&sup2;</td></tr>
+    <tr><td><b>倍数</b></td><td>&mdash;</td><td><b class="hl">3.27 倍</b></td></tr>
+  </table>
+
+  <div class="card">
+    <p style="margin:0"><b>所以呢？</b><br>
+    生态连通与抗台风，从两件互相牵制的事，
+    变成<strong>同一套模具同时交付的两项能力</strong> ——
+    不再需要在「加固结构」与「保障生态」之间做取舍。</p>
+  </div>
+
+  <div class="note">
+    <p style="margin:0"><strong>口径声明。</strong>1.4092% 的透水率是
+    <strong>几何实算</strong>（迎水面投影 [REDACTED:尺寸]&sup2;），
+    <strong>不是 CFD 实测的流量交换率</strong>。两者是不同物理量，我们不混充。
+    复算命令：<code>python demo_evolution.py</code>（纯 Python，秒级出结果）。</p>
+  </div>
+
+  <h2>&#128295; 亲手跑一遍</h2>
+  <pre><code>git clone https://github.com/SINOSHOP-OPEN/SinoPORT.git
+cd SinoPORT
+python -m venv .venv
+.venv\Scripts\activate          # Windows
+pip install -r requirements.txt
+python demo.py                 # -&gt; 4 / 4 步 PASS</code></pre>
+
+  <p><code>demo.py</code> <strong>只需NumPy</strong> ——
+     不需要 FreeCAD、不需要 GPU、不需要 Blender。
+     它依次运行四个验收要求源：</p>
+
+  <table>
+    <tr><th>验收要求源</th><th>结果</th><th>判定内容</th></tr>
+    <tr><td><code>pyramid_spec_r6.py</code></td><td class="ok">[REDACTED:静态结论] 现场实跑判定</td><td>多孔布局规则，D900</td></tr>
+    <tr><td><code>bw_geometry.py</code></td><td class="ok">PASS</td><td>传播段 防波堤，弦线 R=1,650</td></tr>
+    <tr><td><code>berths_spec_r2.py</code></td><td class="ok">[REDACTED:静态结论] 现场实跑判定</td><td>多泊位全含于 R=1,650</td></tr>
+    <tr><td><code>shore_spec_r2.py</code></td><td class="ok">[REDACTED:静态结论] 现场实跑判定</td><td>冬夏双状态</td></tr>
+  </table>
+
+  <h2>&#128200; 参数化 + 实测闭环</h2>
+  <p>举一个真实案例，说明我们不是走过场。当孔径从 1,[REDACTED:尺寸] 改为 [REDACTED:尺寸] 时，
+     若按面积（D&sup2;）外推挖除基准，会得到 <b>0.8100</b>；
+     但<strong>实测比值是 0.8609</strong> ——
+     因为孔径变小使间隙变宽（357 &rarr; [REDACTED:尺寸]），相邻圆柱的斜切体重叠更少。
+     采用实测[REDACTED:配比]后，偏差从 <b>+7.93%</b> 收敛到 <b class="ok">+1.55%</b>。</p>
+
+  <div class="card">
+    <p style="margin:0"><b>几何一改，基准必须重新标定。</b>
+    这才是「参数化 + 实测闭环」的真实含义 ——
+    不是把参数写进文件，而是<strong>每次改动都重新验证并更新验收要求</strong>。</p>
+  </div>
+
+  <h2>&#9878;&#65039; 诚实边界</h2>
+  <table>
+    <tr><th>项目</th><th>状态</th></tr>
+    <tr><td>消浪水动力仿真</td><td><b>解析估算，非 CFD 实测</b> —— 已列入路线图</td></tr>
+    <tr><td>迁移动力学（拖航阻力、稳性）</td><td><b>运动学演示</b>，未做流体力验证</td></tr>
+    <tr><td>波浪能年发电量</td><td><b>白皮书参考值</b>，非本项目实测</td></tr>
+    <tr><td>材料配方</td><td><b>不公开（NDA 约定）</b>；仓库只公开结构与指标</td></tr>
+  </table>
+
+  <p>每一个创新数字都要能回答「<strong>所以呢？</strong>」——
+     而每一项局限都如实登记，不掩饰。</p>
+
+  <h2>&#128279; 许可协议</h2>
+  <p>Apache License 2.0。第三方工具（FreeCAD、FFmpeg、Blender）
+     均以<strong>独立进程</strong>调用，从不链接其库，故不触发 GPL 传染。</p>
+
+  <footer>
+    SinoPORT 工程团队 &middot; 2026-10-20<br>
+    源码：<a href="https://github.com/SINOSHOP-OPEN/SinoPORT" target="_blank">github.com/SINOSHOP-OPEN/SinoPORT</a>
+    &middot; 编码规范 V6.4<br>
+    本页全部数值均由脚本判定，无手写 PASS。
+  </footer>
+
+</div>
+</body>
+</html>

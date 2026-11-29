@@ -44,6 +44,16 @@
 | 108 秒技术展示片 | [#film](https://sinoshop-open.github.io/webpage/#film) |
 | 验证证据 / 数据集总览 | [evidence](https://sinoshop-open.github.io/webpage/docs/evidence/index.html) ｜ [datasets](https://sinoshop-open.github.io/webpage/docs/datasets/index.html) |
 
+## 站内新增：DevLog · Archive · 真善美基座
+
+| 入口 | 说明 | 地址 |
+|:--|:--|:--|
+| 📓 DevLog · 开发日志 | 迭代叙事，含真实 FAIL 记录 | [DevLog/](DevLog/) ｜ [首篇中文](DevLog/001-真实的数据不需要包装.md) ｜ [First post EN](DevLog/001-Real-Data-Needs-No-Packaging.en.md) |
+| 📦 Archive · 历史版本档案馆 | 脱敏后的旧版文件本体 + 脱敏台账 | [Archive/](Archive/) ｜ [脱敏台账](Archive/REDACTION_REPORT.md) |
+| ✦ 真善美开源验证基座 | 真 / 善 / 美 三项独立取证 | [Truth-Goodness-Beauty_Benchmark/](Truth-Goodness-Beauty_Benchmark/) |
+
+---
+
 ## 生态延伸
 
 - [SINOSHIP/sinoshop-openice](https://gitee.com/SINOSHIP/sinoshop-openice) — 极地氢能全链条仿真平台

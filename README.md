@@ -95,6 +95,31 @@ Investigate things, extend knowledge, calm the mind, be sincere, cultivate onese
 
 ---
 
+
+<!-- SINOSFT DEVLOG ENTRY:BEGIN -->
+
+<div align="center">
+
+<table align="center" width="94%" cellspacing="0" cellpadding="18" style="border:2px solid #8a6d3b;border-radius:4px;background:linear-gradient(180deg,#fdfaf4 0%,#f4ece0 100%)">
+<tr><td align="center">
+
+### 📓 DevLog · 开发日志　＆　📦 Archive · 历史版本档案馆
+
+<b>我们把 FAIL 也发出来</b> —— 因为一个只报喜的工程，不值得被复核。
+
+**[→ DevLog 首篇：真实的数据，不需要包装（含 7 条真实 FAIL 记录）→](DevLog/001-真实的数据不需要包装.md)**
+**[→ English →](DevLog/001-Real-Data-Needs-No-Packaging.en.md)** ｜ **[→ 历史档案馆（含脱敏台账）→](Archive/)**
+
+<sub>DevLog = the iteration narrative · Archive = the redacted originals, so the narrative can be cross-checked</sub>
+
+</td></tr></table>
+
+</div>
+
+<!-- SINOSFT DEVLOG ENTRY:END -->
+
+---
+
 ### 硬核成果 · Hard Results
 
 | 成果 | 口径 |

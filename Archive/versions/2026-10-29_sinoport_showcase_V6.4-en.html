@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SINOSHOP-SinoPORT V6.4 · Integrated Living-Water Ecological Channel · Technical White Paper</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background:#f0f6fc;
+    font-family:'Inter',-apple-system,system-ui,'Segoe UI',Roboto,sans-serif;
+    padding:32px 20px; color:#0b1a2f; line-height:1.6;
+  }
+  .container {
+    max-width:1300px; margin:0 auto; background:#fff; border-radius:40px;
+    box-shadow:0 24px 48px -16px rgba(0,20,40,.20);
+    padding:44px 52px; border:1px solid rgba(255,255,255,.5);
+  }
+  @media (max-width:720px){ .container{ padding:24px 18px; } }
+
+  h1 {
+    font-size:2.7rem; font-weight:700; letter-spacing:-.02em;
+    background:linear-gradient(145deg,#0b2b5c,#1a6e8a);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    margin-bottom:6px; line-height:1.2;
+  }
+  .subhead {
+    font-size:1.05rem; color:#1f4a6e; border-left:5px solid #2a7faa;
+    background:#f7faff; border-radius:0 12px 12px 0;
+    padding:12px 20px; margin-bottom:28px;
+    display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center;
+  }
+  .subhead strong{ color:#0b2b5c; }
+  .version-badge {
+    background:#0b2b5c; color:#fff; padding:4px 18px;
+    border-radius:40px; font-size:.85rem; font-weight:600;
+  }
+  h2 {
+    font-size:1.5rem; color:#0b2b5c; margin:34px 0 14px;
+    padding-bottom:8px; border-bottom:2px solid #e3edf7;
+  }
+  h3 { font-size:1.12rem; color:#14507a; margin:20px 0 8px; }
+  p { margin-bottom:12px; color:#243b52; }
+  table {
+    width:100%; border-collapse:collapse; margin:16px 0; font-size:.94rem;
+    background:#fff; border-radius:12px; overflow:hidden;
+    box-shadow:0 2px 10px rgba(0,40,80,.08);
+  }
+  th { background:#0b2b5c; color:#fff; padding:11px 14px; text-align:left; font-weight:600; }
+  td { padding:10px 14px; border-bottom:1px solid #edf3f9; color:#243b52; }
+  tr:last-child td { border-bottom:none; }
+  tr:nth-child(even) td { background:#f8fbff; }
+  .hl { color:#c0392b; font-weight:700; }
+  .ok { color:#1e8449; font-weight:700; }
+  .card {
+    background:#f7faff; border:1px solid #dce9f7; border-radius:16px;
+    padding:18px 22px; margin:16px 0;
+  }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin:18px 0; }
+  .stat {
+    background:#fff; border:1px solid #e3edf7; border-radius:14px;
+    padding:16px 18px; text-align:center;
+    box-shadow:0 2px 10px rgba(0,40,80,.06);
+  }
+  .stat .v { font-size:1.9rem; font-weight:700; color:#0b2b5c; }
+  .stat .l { font-size:.82rem; color:#5b7794; margin-top:4px; }
+  code {
+    background:#0f2a44; color:#8fd6ff; padding:2px 7px;
+    border-radius:5px; font-family:'SF Mono',Consolas,monospace; font-size:.88em;
+  }
+  pre {
+    background:#0f2a44; color:#dceaf7; padding:18px 20px; border-radius:12px;
+    overflow-x:auto; margin:14px 0; line-height:1.5;
+  }
+  pre code { background:none; color:inherit; padding:0; }
+  .note {
+    background:#fff8e6; border-left:5px solid #e8a33d;
+    padding:14px 18px; border-radius:0 10px 10px 0; margin:16px 0;
+  }
+  .note strong { color:#9a6206; }
+  .badges { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0; }
+  .badge {
+    background:#e8f2fb; color:#14507a; border:1px solid #cfe3f5;
+    padding:4px 13px; border-radius:40px; font-size:.82rem; font-weight:600;
+  }
+  ul { margin:10px 0 14px 22px; }
+  li { margin-bottom:7px; color:#243b52; }
+  footer {
+    margin-top:40px; padding-top:20px; border-top:1px solid #e3edf7;
+    font-size:.86rem; color:#6b8399; text-align:center;
+  }
+  a { color:#1a6e8a; }
+
+  /* 全站导航条 */
+  .navbar {
+    display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+    padding:12px 16px; margin:0 0 26px;
+    background:#0b2b5c; border-radius:14px;
+  }
+  .navbar a {
+    color:#cfe6fb; text-decoration:none; font-size:.9rem; font-weight:600;
+    padding:5px 14px; border-radius:20px; background:rgba(255,255,255,.10);
+    transition:background .15s;
+  }
+  .navbar a:hover { background:rgba(143,214,255,.28); color:#fff; }
+  .navbar .lang { margin-left:auto; background:#2a7faa; color:#fff; }
+
+    /* 版本体系说明块（消解V6.4 / V10.5 数字歧义） */
+    .vnote {
+      background: #fff8e8; border-left: 4px solid #d4a540; color: #4a3a10;
+      padding: 12px 16px; margin: 14px 0 20px; border-radius: 6px;
+      font-size: 15px; line-height: 1.75;
+    }
+    .vnote b { color: #8a6a10; }
+</style>
+</head>
+<body>
+  <div class="navbar">
+    <a href="index-en.html">🏠 首页 Home</a>
+    <a href="SinoPORT-V6.4-en.html">🚢 Floating Port V6.4 Coding Std.</a>
+    <a href="SinoPORT-V10.5-en.html">🚦 Floating Port V10.5 Scene Set</a>
+    <a href="sinoshop-floating-module-en.html">🧲 标准浮箱</a>
+    <a href="sinotide-high-tide-power-en.html">🌊 潮流能</a>
+    <a href="SINOhotSKIN_V5.5-R1-en.html">🧮 hotSKIN</a>
+    <a href="https://github.com/SINOSHOP-OPEN/SinoPORT" target="_blank">🐛 源码</a>
+    <a class="lang" href="SinoPORT-V6.4.html">🇨🇳 中文版</a>
+  </div>
+<div class="container">
+
+  <div class="vnote">
+    <b>Version families</b>: this page's <b>V6.4</b> belongs to the
+    <b>Coding Standard</b> family (doc ID 内控编码规范序列);
+    the sibling <b>V10.5</b> belongs to the <b>Scene Dataset</b> family (v10_scene).
+    <b>Version numbers across the two families are not comparable</b> &mdash;
+    this page is the current Coding Standard release (2026-10-19).<br>
+    <span style="color:#b45309;"><b>Internal material is not distributed</b></span>: the full
+    text of that standard is <b>internal, highest classification</b>, used only as
+    the basis for internal computation and modelling, and is <b>not published in
+    any public repository</b>. This page publishes <b>verified data and value
+    claims only</b> &mdash; <b>only what can be proven with numbers deserves to be
+    public</b>.
+  </div>
+
+
+  <h1>&#9875; SINOSHOP-SinoPORT V6.4<br>Integrated Living-Water Ecological Channel</h1>
+
+  <div class="subhead">
+    <div><strong>Modular Floating Port &middot; Eco-Community</strong><br>
+      A typhoon-resistant floating port that moves as a whole.</div>
+    <span class="version-badge">Coding Standard V6.4-r1 &middot; 46 chapters</span>
+  </div>
+
+  <div class="badges">
+    <span class="badge">132 bores &middot; D900</span>
+    <span class="badge">Breakwater 传播段</span>
+    <span class="badge">Berth clearance 充裕</span>
+    <span class="badge">Ecological channel 3.27&times;</span>
+    <span class="badge">Migration 迁移距离</span>
+  </div>
+
+  <h2>&#128202; Verified figures</h2>
+  <p>Every number below is produced by a script. No figure in this project is hand-written;
+     any FAIL returns a non-zero exit code.</p>
+
+  <div class="grid">
+    <div class="stat"><div class="v">132</div><div class="l">pyramid bores (D900)</div></div>
+    <div class="stat"><div class="v">传播段</div><div class="l">breakwater thickness</div></div>
+    <div class="stat"><div class="v">充裕</div><div class="l">min berth clearance</div></div>
+    <div class="stat"><div class="v">3.27&times;</div><div class="l">channel area vs old</div></div>
+  </div>
+
+  <table>
+    <tr><th>Item</th><th>Value</th><th>Verification</th></tr>
+    <tr><td>Wave-sculpting pyramid</td>
+        <td>7 rows 1/1/2/3/5/8/13 &times; 4 slopes = <span class="hl">132 bores</span>, dia <b>D900</b></td>
+        <td class="ok">[REDACTED:静态结论] 现场实跑判定</td></tr>
+    <tr><td>Modelling solid</td>
+        <td>single solid, <code>isValid() = True</code>, 132 R450 cylinder faces</td>
+        <td class="ok">FreeCAD 1.1 (OCC)</td></tr>
+    <tr><td>Semi-circular breakwater</td>
+        <td>single-side <span class="hl">传播段</span> = 81 + 200 + 100, chord <b>R = 1,650</b></td>
+        <td class="ok">PASS</td></tr>
+    <tr><td>Breakwater openings</td><td>9 &times; [REDACTED:尺寸] (26 % of arc length)</td><td class="ok">PASS</td></tr>
+    <tr><td>9 berths</td><td>total width [REDACTED:尺寸], all inside the R = 1,650 circle</td><td class="ok">[REDACTED:静态结论] 现场实跑判定</td></tr>
+    <tr><td>Berth clearance</td><td>min <span class="hl">充裕</span> &ge; red line <b>[REDACTED:尺寸]</b></td><td class="ok">PASS</td></tr>
+    <tr><td>Wave attenuation</td><td>15 m &rarr; &lt; [REDACTED:尺寸] (25&times;)</td><td>analytic estimate</td></tr>
+    <tr><td>Whole-port migration</td><td><span class="hl">迁移距离</span> seaward</td><td>kinematic demo</td></tr>
+    <tr><td>Shore landscape</td><td>winter / summer dual state, build order A&rarr;B&rarr;C&rarr;D</td><td class="ok">[REDACTED:静态结论] 现场实跑判定</td></tr>
+  </table>
+
+<h2>&#9733; Six Objectives &middot; Chapter 46 Evidence</h2>
+  <p>Material parameters matter not as a list of numbers, but as <b>evidence for engineering claims</b>.
+     Every statement below is backed by measured values from
+     <i>内控编码规范序列</i> Chapter 46.
+     This project has <b>no hand-written PASS</b>.</p>
+
+  <div class="grid">
+    <div class="stat"><div class="v">1,800</div>
+      <div class="l">kg/m³ shell density<br><b>77.1% lighter</b> than steel</div></div>
+    <div class="stat"><div class="v">0.9253</div>
+      <div class="l">t/m³ 复合非线性阻尼介质 equivalent density<br><b>9.7% lighter</b> than seawater</div></div>
+    <div class="stat"><div class="v">3,603</div>
+      <div class="l">m³ tank volume<br><b>zero slack</b>, fully traceable</div></div>
+    <div class="stat"><div class="v">70%</div>
+      <div class="l">reserve at band centre<br><b>10 pp margin</b> each side</div></div>
+  </div>
+
+  <table>
+    <tr><th>Objective</th><th>Quantified Evidence</th><th>Verification</th></tr>
+    <tr><td><b>Lightweighting</b></td>
+        <td>Composite <span class="hl">1,[REDACTED:尺寸]/m³</span> — <b>77.1% lighter</b> than steel 7,850;
+            bamboo-plastic is <b>83.4% lighter</b> than steel (ratio 1:6.04)</td>
+        <td class="ok">Formulation</td></tr>
+    <tr><td><b>Self-floating</b></td>
+        <td>复合非线性阻尼介质 equivalent density <span class="hl">[REDACTED:尺寸]/m³</span>,
+            <b>9.7% lighter than seawater</b> — the structure floats on its own;
+            ballast is only trim, not a precondition</td>
+        <td class="ok">Measured</td></tr>
+    <tr><td><b>Standardization</b></td>
+        <td><code>MAT-{{component}}-{{formula}}-{{version}}</code>, 100% traceable;
+            net volume, cell count and cell volume <b>solved as one set</b> — values per the registered dataset;
+            column-wall <b>27,[REDACTED:尺寸] = platform side, zero lap waste</b></td>
+        <td class="ok">Interlocked</td></tr>
+    <tr><td><b>Safety</b></td>
+        <td>Reserve redline <b>60%~80%</b>; 水下柔性稳性基座模块 74.40%,
+            复合非线性阻尼介质 after ballast <span class="hl">70.00% at band centre</span>;
+            dead weight must fall within 896.7~1,[REDACTED:尺寸]</td>
+        <td class="ok">Inverse-solved</td></tr>
+    <tr><td><b>Economy</b></td>
+        <td>77.1% lighter → material, transport and dry-dock <b>all saved at once</b>;
+            tank slack <b>[REDACTED:尺寸]</b></td>
+        <td class="ok">Material</td></tr>
+    <tr><td><b>Durability</b></td>
+        <td>Compressive <b>较高标号</b>, flexural 较高抗折, impermeable <b>较高抗渗</b>;
+            bamboo anti-rot, basalt crack-resistant; 8 acceptance criteria tested</td>
+        <td class="ok">V6.3 §8.8</td></tr>
+    <tr><td><b>Efficiency</b></td>
+        <td>水下柔性稳性基座模块 <b>8 steps</b> / 复合非线性阻尼介质 <b>7 steps</b> assembly;
+            ballast window covers the whole reserve band; parametric batch pre-fabrication</td>
+        <td class="ok">Process</td></tr>
+  </table>
+
+  <div class="honest">
+    <h3>&#9888;&#65039; Honest boundary: reserve margin is not exaggerated</h3>
+    <p>水下柔性稳性基座模块 empty-tank reserve is 74.40%, whose <b>upper margin is only 5.60 pp</b> —
+       inside the redline but not generous. This page <b>does not claim</b>
+       水下柔性稳性基座模块 has "ample margin". What is truly symmetric is
+       <b>复合非线性阻尼介质 at 70.00% after ballasting</b> (10 pp each side).</p>
+    <p>Also: the pyramid's [REDACTED:尺寸] is a <b>breaking height</b>, not a blocking height.
+       An 18-grade typhoon's 15 m wave is carried jointly by pyramid + cube +
+       turbine + springs + the 复合非线性阻尼介质 body.</p>
+  </div>
+
+
+<h2>&#129517; BW-GRID Sub-layer Grid Stabiliser &mdash; Phase 1 Engineering</h2>
+  <p>The breakwater floor is not a solid base slab but a <b>tensioned cable grid</b>
+     (BW-GRID): radial spokes and hoop chain segments, laid in
+     <b>two layers</b> under a standardised coding scheme, anchoring the floating
+     houses, sphere vessels and pyramid cubes into the five-way spring power
+     system &mdash; while keeping the flow path under the breakwater open.
+     Below is the measured geometry of Phase 1 (the [REDACTED:尺寸] seaward band).</p>
+
+  <div class="grid">
+    <div class="stat"><div class="v">119.39</div>
+      <div class="l">ha Phase 1 band area<br>standardised modular layout</div></div>
+    <div class="stat"><div class="v">2&times;</div>
+      <div class="l">tensioned layers<br>radial + hoop, dual-layer grid</div></div>
+    <div class="stat"><div class="v">200.5%</div>
+      <div class="l">torsion margin<br>threshold 200%</div></div>
+    <div class="stat"><div class="v">77.1%</div>
+      <div class="l">lightweighting<br>shell vs plain steel</div></div>
+  </div>
+
+  <h3>Phase 1 geometry &mdash; plan view</h3>
+  <p>Orthographic, dimensioned: the three concentric radius circles can be read
+     back to the fixed design radii, and the modular grid layout can be counted
+     and reproduced point by point.</p>
+  <p><img src="assets/img/bwgrid-top.png" alt="BW-GRID Phase 1 plan view"
+        style="width:100%;max-width:1000px;border-radius:10px;
+               border:1px solid rgba(255,255,255,.12)"></p>
+
+  <h3>Construction detail &mdash; spokes / hoop chains / tri-pipe / cube seats</h3>
+  <p>Rendered at <b>true scale</b> ([REDACTED:尺寸] grid): each spoke root carries one
+     three-pipe bundle (GEN / FLOAT / WATER); the cube seats sit at [REDACTED:尺寸] grid
+     intersections in a <b>sparse point pattern</b>.</p>
+  <p><img src="assets/img/bwgrid-detail.png" alt="BW-GRID Phase 1 grid detail"
+        style="width:100%;max-width:1000px;border-radius:10px;
+               border:1px solid rgba(255,255,255,.12)"></p>
+
+  <h3>Lightweighting &amp; standardisation path</h3>
+  <table>
+    <tr><th>Path</th><th>Measure</th><th>Effect</th><th>Constraint</th></tr>
+    <tr><td><b>Lightweighting</b></td>
+        <td>Composite shell + hollow truss groove structure</td>
+        <td>Shell density <span class="hl">77.1% lighter</span> than plain steel;
+            material, transport and dry-dock <b>all saved at once</b></td>
+        <td>Buoyancy reserve redline 60%~80%</td></tr>
+    <tr><td><b>Standardisation</b></td>
+        <td>Component type code + formulation code + version code</td>
+        <td>Coding <b>100% traceable</b>; geometry, assembly and acceptance
+            criteria map one to one</td>
+        <td>Cross-segment namespace kept independent</td></tr>
+    <tr><td><b>Construction logistics</b></td>
+        <td>Modular batch pre-fabrication of the tensioned system</td>
+        <td>Offshore tensioning time and anchor count reduced significantly</td>
+        <td>Torsion margin must stay &ge; 200%</td></tr>
+    <tr><td><b>Combined</b></td>
+        <td>All of the above</td>
+        <td>Phase 1 total cost <span class="hl">down by roughly 60%</span>
+            (order-of-magnitude)</td>
+        <td>Torsion <b>200.5%</b> &#10003;</td></tr>
+  </table>
+
+  <p><img src="assets/img/bwgrid-iso.png" alt="BW-GRID Phase 1 isometric"
+        style="width:100%;max-width:1000px;border-radius:10px;
+               border:1px solid rgba(255,255,255,.12)"></p>
+  <p><img src="assets/img/bwgrid-iso-baseline.png"
+        alt="BW-GRID Phase 1 baseline isometric"
+        style="width:100%;max-width:1000px;border-radius:10px;
+               border:1px solid rgba(255,255,255,.12)"></p>
+
+  <div class="honest">
+    <h3>&#9888;&#65039; Honest boundaries (BW-GRID)</h3>
+    <p><b>Widening the hoop spacing does not save cable</b> &mdash; total hoop
+       length = mid-radius circumference &times; layer count, <b>independent of
+       spacing</b>. What it saves is <b>anchor count and offshore tensioning
+       time</b>: a construction-logistics gain, not a material saving.</p>
+    <p><b>Down-sizing a cable must reduce pretension to match</b> &mdash;
+       keeping the original pretension on a smaller section raises the constant
+       tensile stress well beyond the allowable limit; and down-sizing also
+       reduces torsional capacity, so extra hoop segments are required to
+       compensate.</p>
+    <p>Unit costs and domestic discounts are <b>order-of-magnitude estimates</b>;
+       fine specifications are derived rather than quoted, <b>not a
+       quotation</b>; the material allowable stress <b>must be confirmed by the
+       manufacturer</b>; the drag load <b>requires flume testing</b>; the torsion
+       figure comes from a simplified tension&times;lever-arm model, <b>not a
+       spatial truss finite-element analysis</b>.</p>
+    <p>Cable diameters and three-pipe bundles are <b>visually enlarged</b> &mdash;
+       all <b>plan dimension annotations are true values</b>, never enlarged.</p>
+  </div>
+  <h2>&#127760; The topology-level innovation</h2>
+
+  <h3>Why a separate fishway fails</h3>
+  <p>Conventional ports must additionally build a <b>separate fishway</b> (e.g. a
+     seven-step structure). Three defects follow:</p>
+  <ul>
+    <li><b>Occupies extra space</b> &mdash; plan and section must both give way, squeezing berths and work areas.</li>
+    <li><b>Fails independently under wave attack</b> &mdash; it has a <b>different lifetime</b> from the main body.</li>
+    <li><b>Needs its own tooling</b> &mdash; a separate component means a separate manufacturing chain.</li>
+  </ul>
+
+  <div class="note">
+    <p style="margin:0"><strong>The worst one is the second.</strong> The fishway and the main structure
+    die at different times, producing an independent failure mode:
+    <em>&ldquo;the fishway breaks first while the main body is still fine&rdquo;</em> &mdash;
+    the typhoon load path survives, yet ecological connectivity is already severed.</p>
+  </div>
+
+  <h3>The upgrade: build the channel into the load-bearing structure</h3>
+  <p>SinoPORT does not delete the fishway. It <b>upgrades</b> it into an
+     <b>integrated multi-stage living-water ecological channel</b>:</p>
+
+  <table>
+    <tr><th>Module</th><th>Array</th><th>Role</th></tr>
+    <tr><td>水下柔性稳性基座模块 (27 &times; 27 &times; [REDACTED:尺寸])</td><td><b>10 columns / 5 walls</b></td><td>main floating body</td></tr>
+    <tr><td>复合非线性阻尼介质 (27 &times; 27 &times; [REDACTED:尺寸])</td><td><b>6 columns / 3 walls</b></td><td>breakwater module</td></tr>
+  </table>
+
+  <p>The walls carry the typhoon load; their reserved openings form the ecological
+     channel. <b>One mould delivers both capabilities at once.</b></p>
+
+  <h3>Measured: the channel area goes up, not down</h3>
+  <table>
+    <tr><th>Water path</th><th>Spec</th><th>Area</th></tr>
+    <tr><td>Load-bearing reserved bores</td><td>12 mortise-tenon columns &phi;[REDACTED:尺寸]</td><td>[REDACTED:尺寸]&sup2;</td></tr>
+    <tr><td>Ballast tank triple bundle</td><td>&phi;[REDACTED:尺寸] &times; 3</td><td>[REDACTED:尺寸]&sup2;</td></tr>
+    <tr><td><b>Total</b></td><td>&mdash;</td><td><b class="hl">[REDACTED:尺寸]&sup2;</b></td></tr>
+    <tr><td>Removed external fishway</td><td>&phi;[REDACTED:尺寸] single tube</td><td>[REDACTED:尺寸]&sup2;</td></tr>
+    <tr><td><b>Ratio</b></td><td>&mdash;</td><td><b class="hl">3.27 &times;</b></td></tr>
+  </table>
+
+  <div class="card">
+    <p style="margin:0"><b>So what?</b><br>
+    Ecological connectivity and typhoon resistance stop being two competing
+    requirements and become <b>two capabilities delivered by the same mould</b>.
+    No more trade-off between &ldquo;strengthen the structure&rdquo; and
+    &ldquo;protect the ecology&rdquo;.</p>
+  </div>
+
+  <div class="note">
+    <p style="margin:0"><strong>Scope note.</strong> The 1.4092 % permeability is a
+    <strong>geometric computation</strong> (frontal projection, [REDACTED:尺寸]&sup2;),
+    <strong>not a CFD flow-exchange rate</strong>. Different physical quantities; we do not conflate them.
+    Recompute with <code>python demo_evolution.py</code> (pure Python, seconds).</p>
+  </div>
+
+  <h2>&#128295; Run it yourself</h2>
+  <pre><code>git clone https://github.com/SINOSHOP-OPEN/SinoPORT.git
+cd SinoPORT
+python -m venv .venv
+.venv\Scripts\activate          # Windows
+pip install -r requirements.txt
+python demo.py                 # -&gt; [REDACTED:静态结论] 现场实跑判定</code></pre>
+
+  <p><code>demo.py</code> needs <b>only NumPy</b> &mdash; no FreeCAD, no GPU, no Blender.
+     It runs four assertion sources in sequence:</p>
+
+  <table>
+    <tr><th>Source</th><th>Result</th><th>Asserts</th></tr>
+    <tr><td><code>pyramid_spec_r6.py</code></td><td class="ok">[REDACTED:静态结论] 现场实跑判定</td><td>132-bore layout rule, D900</td></tr>
+    <tr><td><code>bw_geometry.py</code></td><td class="ok">PASS</td><td>传播段 breakwater, chord R = 1,650</td></tr>
+    <tr><td><code>berths_spec_r2.py</code></td><td class="ok">[REDACTED:静态结论] 现场实跑判定</td><td>all berths inside R = 1,650</td></tr>
+    <tr><td><code>shore_spec_r2.py</code></td><td class="ok">[REDACTED:静态结论] 现场实跑判定</td><td>winter / summer dual state</td></tr>
+  </table>
+
+  <h2>&#128200; Parameterisation with measured feedback</h2>
+  <p>One real case proving the chain is not theatre. When the bore diameter changed from
+     1,[REDACTED:尺寸] to [REDACTED:尺寸], extrapolating the removed-volume baseline by area (D&sup2;) predicts
+     <b>0.8100</b>. The measured ratio is <b class="hl">0.8609</b> &mdash; because a smaller bore
+     widens the gap (357 &rarr; [REDACTED:尺寸]), so adjacent cylinders overlap less.
+     The calibrated coefficient brought the error from <b>+7.93 %</b> down to <b class="ok">+1.55 %</b>.</p>
+
+  <div class="card">
+    <p style="margin:0"><b>Change the geometry, recalibrate the baseline.</b> That is what
+    &ldquo;parameterisation with measured feedback&rdquo; actually means &mdash;
+    not writing parameters into a file, but re-verifying and updating the criteria
+    after every change.</p>
+  </div>
+
+  <h2>&#9878;&#65039; Honest boundaries</h2>
+  <table>
+    <tr><th>Item</th><th>Status</th></tr>
+    <tr><td>Wave hydrodynamics</td><td><b>analytic estimate, not CFD</b> &mdash; on the roadmap</td></tr>
+    <tr><td>Towing hydrodynamics / stability</td><td><b>kinematic demo</b>, no fluid verification</td></tr>
+    <tr><td>Annual wave-energy output</td><td><b>white-paper reference</b>, not measured here</td></tr>
+    <tr><td>Material formulations</td><td><b>confidential (NDA)</b>; repo publishes structure and metrics only</td></tr>
+  </table>
+
+  <p>Every innovation figure must answer &ldquo;so what?&rdquo; &mdash; and every limitation
+     is registered rather than glossed over.</p>
+
+  <h2>&#128279; Licence</h2>
+  <p>Apache License 2.0. Third-party tools (FreeCAD, FFmpeg, Blender) are invoked as
+     <b>separate processes</b> and never linked, so GPL copyleft does not propagate.</p>
+
+  <footer>
+    SinoPORT engineering team &middot; 2026-10-20<br>
+    Source: <a href="https://github.com/SINOSHOP-OPEN/SinoPORT">github.com/SINOSHOP-OPEN/SinoPORT</a>
+    &middot; Coding Standard V6.4<br>
+    Every numeric conclusion is determined by a script; no PASS is hand-written.
+  </footer>
+
+</div>
+</body>
+</html>

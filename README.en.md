@@ -49,6 +49,20 @@
 
 ---
 
+
+<!-- SINOSFT DEVLOG ENTRY:BEGIN -->
+
+> 📓 **DevLog — the engineering journal**　＆　📦 **Archive — the historical version repository**
+>
+> **We publish our FAIL records too** — an engineering project that only reports good news is not worth reviewing.
+>
+> **[→ DevLog 001: Real Data Needs No Packaging (7 real FAIL records) →](DevLog/001-Real-Data-Needs-No-Packaging.en.md)**
+> ｜ [中文 →](DevLog/001-真实的数据不需要包装.md) ｜ **[→ Archive (with redaction ledger) →](Archive/)**
+
+<!-- SINOSFT DEVLOG ENTRY:END -->
+
+---
+
 ## Key Entries
 
 | Document | Link |
