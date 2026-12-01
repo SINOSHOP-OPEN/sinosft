@@ -1,3 +1,70 @@
+# SinoSFT - Sea-Crossing Floating Tunnel Bridge Home
+
+**A third path across the deep: flotation - neither buried in the seabed nor exposed at the surface. Mathematics as constitution, code as walls.**
+
+> Seek truth from facts; design our ocean homeland and benefit all beings.
+
+## Overview
+
+SinoSFT explores a new structural form for sea crossing, connecting islands with the mainland. Beyond the buried tunnel and the surface bridge, flotation is constrained by buoyancy and mooring within a specific depth band, holding its form adaptively under load. The threshold is mathematical: formal properties are written as machine-proveable propositions.
+
+## Core Capabilities
+
+- Formal axioms verified by Lean 4 and Z3 SMT: static equilibrium, time-delay robust stability, breakwater transmission coefficient, tidal siphon energy self-sufficiency and full-system coupled stability
+- Height-stable tidal wave-attenuation power technology
+- Dynamic load cancellation system
+- Floating mangrove platform for wave attenuation and power
+- Pressure balance and bio-inspired hollow self-buoyancy
+- Emergency egress matrix
+
+## Quick Entries
+
+- Project homepage: [https://sinoshop-open.github.io/webpage/](https://sinoshop-open.github.io/webpage/)
+- SINOSFT main repository: [https://github.com/SINOSHOP-OPEN/sinosft](https://github.com/SINOSHOP-OPEN/sinosft)
+- SINOTIDE algorithm repository: [https://github.com/SINOSHOP-OPEN/sinotide](https://github.com/SINOSHOP-OPEN/sinotide)
+- SINOPORT floating port: [https://github.com/SINOSHOP-OPEN/SinoPORT](https://github.com/SINOSHOP-OPEN/SinoPORT)
+- Simulation and verification repository: [https://gitee.com/sinoshop/Sinoport-public](https://gitee.com/sinoshop/Sinoport-public)
+- Technical whitepaper: [https://sinoshop-open.github.io/webpage/whitepaper.html](https://sinoshop-open.github.io/webpage/whitepaper.html)
+- Letter on harmony of all beings: [https://sinoshop-open.github.io/webpage/harmony.html](https://sinoshop-open.github.io/webpage/harmony.html)
+- Manifesto: [https://sinoshop-open.github.io/webpage/docs/manifesto.html](https://sinoshop-open.github.io/webpage/docs/manifesto.html)
+- Evaluation kit: [https://sinoshop-open.github.io/webpage/index.html#eval-kit](https://sinoshop-open.github.io/webpage/index.html#eval-kit)
+- Galaxy navigation: [https://gitee.com/sinoshop/sinoshop-hub](https://gitee.com/sinoshop/sinoshop-hub)
+- Public simulation scripts: [sim/](sim/)
+- Site map: [docs/SITE_MAP.md](docs/SITE_MAP.md)
+- Technical controlled edition: [README_技术受控版.md](README_技术受控版.md)
+- Previous English version: [README.en.md](./README.en.md)
+
+## Three Territories
+
+SinoPORT solves heavy-load stability, SinoSFT explores spatial crossing, and SINOSHOP builds ecological habitation. Together they form a future ocean civilisation.
+
+## Further References (preserved from the original)
+
+- Verification scripts: https://gitee.com/sinoshop/SINOSFT/tree/master/verify
+- Whitepaper (Gitee): https://gitee.com/sinoshop/SINOSFT/blob/master/docs/SINOSFT_公开版白皮书.md
+- Whitepaper summary: https://gitee.com/sinoshop/SINOSFT/blob/master/docs/SINOSFT_公开版白皮书摘要.md
+- Main repository on Gitee: https://gitee.com/sinoshop/SINOSFT
+- Secondary Gitee entry: https://gitee.com/sinoshop/sinosft
+- Concept figure: https://gitee.com/sinoshop/SINOSFT/blob/master/figures/fig01_cross_section_concept.png
+- Dataset index: https://sinoshop-open.github.io/webpage/docs/datasets/index.html
+- Technical film: https://sinoshop-open.github.io/webpage/#film
+- SinoTide on Gitee: https://gitee.com/sinoshop/SinoTide
+- SINOSHOP-OS: https://gitee.com/sinoshop/sinoshop-os
+- SinoPORT on Gitee: https://gitee.com/sinoshop/SinoPORT
+- Formal proof core: https://gitee.com/sinosft/sinosft-core-math
+- Ecosystem: https://gitee.com/SINOSHIP/sinoshop-openice | https://gitee.com/SINOSHIP/sinoship
+- Licence badge: https://img.shields.io/badge/License-Apache--2.0-2ea88c?style=flat-square
+- Math kernel badges: https://img.shields.io/badge/数学内核-Lean%204%20%2B%20Z3%20SMT-2ea88c?style=flat-square&logo=lean&logoColor=white | https://img.shields.io/badge/数学内核-Lean_4_+_Z3_SMT-1b2f4a?style=flat-square
+- Data IP badges: https://img.shields.io/badge/数据知识产权-已发证_1_项_·_平台在册_19_条-8a6d3b?style=flat-square | https://img.shields.io/badge/数据知识产权已登记-SZ2026110011630.1-1b2f4a?style=flat-square&logo=readme&logoColor=white
+- Assertion badge: https://img.shields.io/badge/物理断言验证包-512_项_·_一键复现_·_EXIT%3D0-1b2f4a?style=flat-square
+- Floating base badge: https://img.shields.io/badge/跨海悬浮交通底座-1%2C188_m-2ea88c?style=flat-square
+
+---
+
+[ 中文版 / Chinese ](README_CN.md) | [ English ](README.md)
+
+---
+
 <!-- SINOSFT OPEN MANIFESTO:BEGIN -->
 
 <div align="center">
