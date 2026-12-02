@@ -1,4 +1,19 @@
 # SinoSFT - Sea-Crossing Floating Tunnel Bridge Home
+<!-- OFFICIAL DOMAINS:BEGIN -->
+<table align="center">
+<tr>
+<td><b>🌊 官方域名 / Official domains</b></td>
+<td>权威主域 / Root domain: sinoshop.org</td>
+<td><a href="https://open.sinoshop.org">技术开源站 / Open site</a></td>
+<td><a href="https://ou.sinoshop.org">善乐生 AI 开放学堂 / AI Open University</a></td>
+<td><a href="https://www.sinosft.com">历史品牌入口 / Legacy brand entry</a> → <a href="https://open.sinoshop.org">open.sinoshop.org</a></td>
+</tr>
+<tr>
+<td colspan="5"><b>本仓库 / This repository:</b> <code>sft.sinoshop.org</code> · 代码仓入口 / Repo entries: <a href="https://sft.sinoshop.org">sft</a> · <a href="https://port.sinoshop.org">port</a> · <a href="https://ship.sinoshop.org">ship</a></td>
+</tr>
+</table>
+<!-- OFFICIAL DOMAINS:END -->
+
 
 **A third path across the deep: flotation - neither buried in the seabed nor exposed at the surface. Mathematics as constitution, code as walls.**
 
@@ -19,15 +34,15 @@ SinoSFT explores a new structural form for sea crossing, connecting islands with
 
 ## Quick Entries
 
-- Project homepage: [https://sinoshop-open.github.io/webpage/](https://sinoshop-open.github.io/webpage/)
+- Project homepage: [https://open.sinoshop.org/](https://open.sinoshop.org/)
 - SINOSFT main repository: [https://github.com/SINOSHOP-OPEN/sinosft](https://github.com/SINOSHOP-OPEN/sinosft)
 - SINOTIDE algorithm repository: [https://github.com/SINOSHOP-OPEN/sinotide](https://github.com/SINOSHOP-OPEN/sinotide)
 - SINOPORT floating port: [https://github.com/SINOSHOP-OPEN/SinoPORT](https://github.com/SINOSHOP-OPEN/SinoPORT)
 - Simulation and verification repository: [https://gitee.com/sinoshop/Sinoport-public](https://gitee.com/sinoshop/Sinoport-public)
-- Technical whitepaper: [https://sinoshop-open.github.io/webpage/whitepaper.html](https://sinoshop-open.github.io/webpage/whitepaper.html)
-- Letter on harmony of all beings: [https://sinoshop-open.github.io/webpage/harmony.html](https://sinoshop-open.github.io/webpage/harmony.html)
-- Manifesto: [https://sinoshop-open.github.io/webpage/docs/manifesto.html](https://sinoshop-open.github.io/webpage/docs/manifesto.html)
-- Evaluation kit: [https://sinoshop-open.github.io/webpage/index.html#eval-kit](https://sinoshop-open.github.io/webpage/index.html#eval-kit)
+- Technical whitepaper: [https://open.sinoshop.org/whitepaper.html](https://open.sinoshop.org/whitepaper.html)
+- Letter on harmony of all beings: [https://open.sinoshop.org/harmony.html](https://open.sinoshop.org/harmony.html)
+- Manifesto: [https://open.sinoshop.org/docs/manifesto.html](https://open.sinoshop.org/docs/manifesto.html)
+- Evaluation kit: [https://open.sinoshop.org/index.html#eval-kit](https://open.sinoshop.org/index.html#eval-kit)
 - Galaxy navigation: [https://gitee.com/sinoshop/sinoshop-hub](https://gitee.com/sinoshop/sinoshop-hub)
 - Public simulation scripts: [sim/](sim/)
 - Site map: [docs/SITE_MAP.md](docs/SITE_MAP.md)
@@ -46,8 +61,8 @@ SinoPORT solves heavy-load stability, SinoSFT explores spatial crossing, and SIN
 - Main repository on Gitee: https://gitee.com/sinoshop/SINOSFT
 - Secondary Gitee entry: https://gitee.com/sinoshop/sinosft
 - Concept figure: https://gitee.com/sinoshop/SINOSFT/blob/master/figures/fig01_cross_section_concept.png
-- Dataset index: https://sinoshop-open.github.io/webpage/docs/datasets/index.html
-- Technical film: https://sinoshop-open.github.io/webpage/#film
+- Dataset index: https://open.sinoshop.org/docs/datasets/index.html
+- Technical film: https://open.sinoshop.org/#film
 - SinoTide on Gitee: https://gitee.com/sinoshop/SinoTide
 - SINOSHOP-OS: https://gitee.com/sinoshop/sinoshop-os
 - SinoPORT on Gitee: https://gitee.com/sinoshop/SinoPORT
@@ -94,7 +109,7 @@ SinoPORT solves heavy-load stability, SinoSFT explores spatial crossing, and SIN
 
 <!-- SINOSHOP GALAXY NAV:BEGIN -->
 
-> 🌐 [项目官网](https://sinoshop-open.github.io/webpage/) ｜ 🚀 [SINOSFT 主仓](https://github.com/SINOSHOP-OPEN/sinosft) ｜ 🌊 [SINOTIDE 算法仓](https://github.com/SINOSHOP-OPEN/sinotide) ｜ ⚓ [SINOPORT 悬浮港](https://github.com/SINOSHOP-OPEN/SinoPORT) ｜ 🧪 [代码仿真验证仓](https://gitee.com/sinoshop/Sinoport-public)
+> 🌐 [项目官网](https://open.sinoshop.org/) ｜ 🚀 [SINOSFT 主仓](https://github.com/SINOSHOP-OPEN/sinosft) ｜ 🌊 [SINOTIDE 算法仓](https://github.com/SINOSHOP-OPEN/sinotide) ｜ ⚓ [SINOPORT 悬浮港](https://github.com/SINOSHOP-OPEN/SinoPORT) ｜ 🧪 [代码仿真验证仓](https://gitee.com/sinoshop/Sinoport-public)
 
 <!-- SINOSHOP GALAXY NAV:END -->
 
@@ -154,7 +169,7 @@ Investigate things, extend knowledge, calm the mind, be sincere, cultivate onese
 <div align="center">
 
 [![物理断言](https://img.shields.io/badge/物理断言验证包-512_项_·_一键复现_·_EXIT%3D0-1b2f4a?style=flat-square)](https://github.com/SINOSHOP-OPEN/sinosft/tree/main/verify)
-[![数据知识产权](https://img.shields.io/badge/数据知识产权-已发证_1_项_·_平台在册_19_条-8a6d3b?style=flat-square)](https://sinoshop-open.github.io/webpage/docs/datasets/index.html)
+[![数据知识产权](https://img.shields.io/badge/数据知识产权-已发证_1_项_·_平台在册_19_条-8a6d3b?style=flat-square)](https://open.sinoshop.org/docs/datasets/index.html)
 [![登记证书](https://img.shields.io/badge/数据知识产权已登记-SZ2026110011630.1-1b2f4a?style=flat-square&logo=readme&logoColor=white)](assets/Data_IP_Certificate_SZ2026110011630.1.pdf)
 [![跨海悬浮底座](https://img.shields.io/badge/跨海悬浮交通底座-1%2C188_m-2ea88c?style=flat-square)](https://github.com/SINOSHOP-OPEN/sinosft/blob/main/figures/fig01_cross_section_concept.png)
 [![License](https://img.shields.io/badge/License-Apache--2.0-2ea88c?style=flat-square)](LICENSE)
@@ -216,7 +231,7 @@ Investigate things, extend knowledge, calm the mind, be sincere, cultivate onese
 
 <b>我们把 FAIL 也发出来</b> —— 因为一个只报喜的工程，不值得被复核。
 
-**[→ DevLog 首页 · 全部日志 →](https://sinoshop-open.github.io/webpage/devlog/index.html)** ｜ **[→ DevLog 000 开篇语 · 从心念到现实 →](https://sinoshop-open.github.io/webpage/devlog/000-opening-statement.html)** ｜ **[→ 第一篇 · 7 条真实 FAIL 记录 →](https://sinoshop-open.github.io/webpage/devlog/001-real-data-needs-no-packaging.html)** ｜ **[→ Opening Statement EN →](https://sinoshop-open.github.io/webpage/devlog/000-opening-statement.en.html)** ｜ **[→ First post EN →](https://sinoshop-open.github.io/webpage/devlog/001-real-data-needs-no-packaging.en.html)** ｜ **[→ 历史档案馆（含脱敏台账）→](Archive/)**
+**[→ DevLog 首页 · 全部日志 →](https://open.sinoshop.org/devlog/index.html)** ｜ **[→ DevLog 000 开篇语 · 从心念到现实 →](https://open.sinoshop.org/devlog/000-opening-statement.html)** ｜ **[→ 第一篇 · 7 条真实 FAIL 记录 →](https://open.sinoshop.org/devlog/001-real-data-needs-no-packaging.html)** ｜ **[→ Opening Statement EN →](https://open.sinoshop.org/devlog/000-opening-statement.en.html)** ｜ **[→ First post EN →](https://open.sinoshop.org/devlog/001-real-data-needs-no-packaging.en.html)** ｜ **[→ 历史档案馆（含脱敏台账）→](Archive/)**
 
 <sub>DevLog = the iteration narrative · Archive = the redacted originals, so the narrative can be cross-checked</sub>
 
@@ -242,10 +257,10 @@ Investigate things, extend knowledge, calm the mind, be sincere, cultivate onese
 
 | 关键文档 | 入口 |
 |:--|:--|
-| 《SINOSFT 技术白皮书》公开版 V22.0-s | [深蓝画卷（网页版）](https://sinoshop-open.github.io/webpage/whitepaper.html) ｜ [Gitee 文本](https://gitee.com/sinoshop/SINOSFT/blob/master/docs/SINOSFT_公开版白皮书.md) ｜ [一页摘要](https://gitee.com/sinoshop/SINOSFT/blob/master/docs/SINOSFT_公开版白皮书摘要.md) |
+| 《SINOSFT 技术白皮书》公开版 V22.0-s | [深蓝画卷（网页版）](https://open.sinoshop.org/whitepaper.html) ｜ [Gitee 文本](https://gitee.com/sinoshop/SINOSFT/blob/master/docs/SINOSFT_公开版白皮书.md) ｜ [一页摘要](https://gitee.com/sinoshop/SINOSFT/blob/master/docs/SINOSFT_公开版白皮书摘要.md) |
 | SINOTIDE 仿真代码 —— 定深悬浮与取能的算法验证，详见 [SINOTIDE 仓库](https://github.com/SINOSHOP-OPEN/sinotide) | [Gitee](https://gitee.com/sinoshop/SinoTide) ｜ [GitHub](https://github.com/SINOSHOP-OPEN/sinotide) |
 | SINOPORT 悬浮港 —— 悬浮港的受力底座，详见 [SINOPORT 仓库](https://github.com/SINOSHOP-OPEN/SinoPORT) | [Gitee](https://gitee.com/sinoshop/SinoPORT) ｜ [GitHub](https://github.com/SINOSHOP-OPEN/SinoPORT) |
-| 《致众生和谐书》 | [在线直读](https://sinoshop-open.github.io/webpage/harmony.html) |
+| 《致众生和谐书》 | [在线直读](https://open.sinoshop.org/harmony.html) |
 | 公开仿真脚本（sim/） | [sim/force_balance.py](sim/force_balance.py) ｜ [sim/pascal_membrane.py](sim/pascal_membrane.py) ｜ [sim/verify_logic.py](sim/verify_logic.py) |
 | 站内系列地图 · 一次抵达，全域可达 | [docs/SITE_MAP.md](docs/SITE_MAP.md) |
 
@@ -409,11 +424,11 @@ SINOSHOP-SinoSFT-SinoPORT 体系提出的一种探索：针对个体化技术资
 <tr>
 <td><b>🌊 SINOSHOP 星系</b></td>
 <td><a href="https://gitee.com/sinoshop/sinoshop-hub">星系导航</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/">官网</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/index.html#eval-kit">评审直链</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/harmony.html">🕊️ 致众生和谐书</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/docs/manifesto.html">📜 海洋文明工程宣言</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/whitepaper.html">技术白皮书</a></td>
+<td><a href="https://open.sinoshop.org/">官网</a></td>
+<td><a href="https://open.sinoshop.org/index.html#eval-kit">评审直链</a></td>
+<td><a href="https://open.sinoshop.org/harmony.html">🕊️ 致众生和谐书</a></td>
+<td><a href="https://open.sinoshop.org/docs/manifesto.html">📜 海洋文明工程宣言</a></td>
+<td><a href="https://open.sinoshop.org/whitepaper.html">技术白皮书</a></td>
 </tr>
 </table>
 <!-- SINOSHOP SYSTEM STRIP:END -->
@@ -426,7 +441,7 @@ SINOSHOP-SinoSFT-SinoPORT 体系提出的一种探索：针对个体化技术资
 
 > **观天之道，执天之行。以术载道，造福众生。**
 
-**108 秒技术展示片** —— [▶ 在线播放（GitHub Pages · 点开即看 · 无需下载）](https://sinoshop-open.github.io/webpage/#film)
+**108 秒技术展示片** —— [▶ 在线播放（GitHub Pages · 点开即看 · 无需下载）](https://open.sinoshop.org/#film)
 
 <!-- CREED:START -->
 <!-- ◆ 20261029 核心纲领置顶 -->
