@@ -28,7 +28,7 @@ Seek truth from facts, design our ocean homeland, and benefit all beings.
 
 <!-- SINOSHOP GALAXY NAV:BEGIN -->
 
-> 🌐 [Project Homepage](https://sinoshop-open.github.io/webpage/) ｜ 🚀 [SINOSFT Main Repository](https://github.com/SINOSHOP-OPEN/sinosft) ｜ 🌊 [SINOTIDE Algorithm Repository](https://github.com/SINOSHOP-OPEN/sinotide) ｜ ⚓ [SINOPORT Floating Port](https://github.com/SINOSHOP-OPEN/SinoPORT) ｜ 🧪 [Simulation & Verification Repository](https://gitee.com/sinoshop/Sinoport-public)
+> 🌐 [Project Homepage](https://sinoshop-open.github.io/webpage/) ｜ 🚀 [SINOSFT Main Repository](https://github.com/SINOSHOP-OPEN/sinosft) ｜ 🌊 [SINOTIDE Algorithm Repository](https://github.com/SINOSHOP-OPEN/sinotide) ｜ ⚓ [SINOPORT Floating Port](https://github.com/SINOSHOP-OPEN/SinoPORT) ｜ 🧪 [Simulation & Verification Repository](https://gitee.com/sinoshop/Sinoport-public) ｜ 🎓 [AI Open University](https://ou.sinoshop.org)
 
 <!-- SINOSHOP GALAXY NAV:END -->
 
