@@ -30,7 +30,7 @@ Seek truth from facts, design our ocean homeland, and benefit all beings.
 
 <!-- SINOSHOP GALAXY NAV:BEGIN -->
 
-> 🌐&nbsp;[Project Homepage](https://sinoshop-open.github.io/webpage/) ｜ 🚀&nbsp;[SINOSFT Main Repository](https://gitee.com/sinoshop/SINOSFT) ｜ 🌊&nbsp;[SINOTIDE Algorithm Repository](https://gitee.com/sinoshop/SinoTide) ｜ ⚓&nbsp;[SINOPORT Floating Port](https://gitee.com/sinoshop/SinoPORT) ｜ 🧪&nbsp;[Simulation & Verification Repository](https://gitee.com/sinoshop/Sinoport-public)
+> 🌐&nbsp;[Project Homepage](https://sinoshop-open.github.io/webpage/) ｜ 🚀&nbsp;[SINOSFT Main Repository](https://gitee.com/sinoshop/SINOSFT) ｜ 🌊&nbsp;[SINOTIDE Algorithm Repository](https://gitee.com/sinoshop/SinoTide) ｜ ⚓&nbsp;[SINOPORT Floating Port](https://gitee.com/sinoshop/SinoPORT) ｜ 🧪&nbsp;[Simulation & Verification Repository](https://gitee.com/sinoshop/Sinoport-public) ｜ 🎓&nbsp;[AI Open University](https://ou.sinoshop.org)
 
 <!-- SINOSHOP GALAXY NAV:END -->
 
