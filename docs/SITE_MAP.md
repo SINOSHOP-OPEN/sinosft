@@ -23,6 +23,7 @@
 | A/B/C 三系统规则（机制层公开） | [rules/](rules/) |
 | 宏观自洽验证脚本 | [verify/verify_sft_public_macro.py](../verify/verify_sft_public_macro.py) |
 | 技术开源合作站（面向工程师） | [sinosft-opensource.html](sinosft-opensource.html) |
+| 开源交付的完整性与可复现性纪律 | [OPEN_SOURCE_INTEGRITY_DISCIPLINE.md](OPEN_SOURCE_INTEGRITY_DISCIPLINE.md) |
 | 概念剖面（零参数示意） | [figures/fig01_cross_section_concept.png](../figures/fig01_cross_section_concept.png) |
 
 ## SinoTide 仓 · 关键入口
